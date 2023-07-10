@@ -36,7 +36,7 @@ const Navbar = () => {
               } hover:text-timberWolf text-[21px] font-medium font-mova 
                 uppercase tracking-[3px] cursor-pointer nav-links`}
               onClick={() => setActive(nav.title)}>
-              <a href={`${nav.id}`}>{nav.title}</a>
+              <Link href={`${nav.id}`}>{nav.title}</Link>
             </li>
           ))}
           

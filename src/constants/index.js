@@ -180,8 +180,8 @@ const projects = [
       },
     ],
     image: mockup,
-    repo: 'https://ciceromarra.vercel.app/learning-experience-design',
-    demo: 'https://ciceromarra.vercel.app/learning-experience-design',
+    repo: '/learning-experience-design',
+    demo: '/learning-experience-design ',
   },
   
   

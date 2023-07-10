@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { SectionWrapper } from "../hoc";
+import { useNavigate } from "react-router-dom";
 import { styles } from "../styles";
 import { github, pineapple, pineappleHover } from "../assets";
 import { projects } from "../constants";
@@ -17,6 +18,12 @@ const ProjectCard = ({
   active,
   handleClick,
 }) => {
+  const navigate = useNavigate();
+
+  const handleButtonClick = () => {
+    navigate(demo);
+  };
+
   return (
     <motion.div
       variants={fadeIn("right", "spring", index * 0.5, 0.75)}
@@ -69,6 +76,7 @@ const ProjectCard = ({
             >
               {description}
             </p>
+            
             <button
               className="live-demo flex justify-center 
               sm:text-[16px] text-[14px] text-timberWolf 
@@ -78,7 +86,7 @@ const ProjectCard = ({
               sm:mt-[22px] mt-[16px] hover:bg-battleGray 
               hover:text-eerieBlack transition duration-[0.2s] 
               ease-in-out"
-              onClick={() => window.open(demo)}
+              onClick={handleButtonClick}
               onMouseOver={() => {
                 document
                   .querySelector(".btn-icon")
