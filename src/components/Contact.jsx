@@ -9,7 +9,7 @@ import { send, sendHover } from "../assets";
 const Contact = ({ contact }) => {
   return (
     <div
-      className="-mt-[8rem] xl:flex-row flex-col-reverse
+      className="-mt-[4rem] xl:flex-row flex-col-reverse
       flex gap-10 overflow-hidden"
     >
       <motion.div
@@ -17,7 +17,7 @@ const Contact = ({ contact }) => {
         className="flex-[0.75] bg-jet p-8 rounded-2xl"
       >
         <p className={styles.sectionSubText}>Get in touch</p>
-        <h2 className={` ${styles.heroHeadText} font-bold text-platinum hover:text-red `}>LET'S WORK TOGETHER</h2>
+        <h2 className={` ${styles.heroHeadText} font-futuraHeavy text-platinum hover:text-red `}>LET'S WORK TOGETHER</h2>
         <div
           className="flex-row flex-col-reverse 
       flex gap-10 overflow-hidden"
@@ -39,7 +39,7 @@ const Contact = ({ contact }) => {
                 >
                   Notion
                 </a>
-                <a href="" target="_blank" className="hover:text-red max-sm:mb-4">
+                <a href="mailto:cicero.n.marra@gmail.com" target="_blank" className="hover:text-red max-sm:mb-4">
                   Email
                 </a>
                 <a href="" target="_blank" className="hover:text-red max-sm:mb-4">
@@ -54,4 +54,4 @@ const Contact = ({ contact }) => {
   );
 };
 
-export default SectionWrapper(Contact);
+export default SectionWrapper(Contact, "contact");

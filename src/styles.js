@@ -23,13 +23,13 @@ const styles = {
     'text-eerieBlack font-medium lg:text-[26px] max-sm:text-[20px] xs:text-[20px] text-[16px] lg:leading-[34px]',
 
   sectionHeadText:
-    'text-eerieBlack font-black md:text-[60px] sm:text-[48px] xs:text-[40px] text-[30px] font-poppins',
+    'text-eerieBlack font-black font-futuraHeavy  md:text-[60px] sm:text-[48px] xs:text-[40px] text-[30px] ',
   sectionHeadTextLight:
-    'text-timberWolf font-black md:text-[60px] sm:text-[48px] xs:text-[40px] text-[30px] font-poppins',
+    'text-timberWolf font-black font-futuraHeavy md:text-[60px] sm:text-[48px] xs:text-[40px] text-[30px] ',
   sectionSubText:
-    'sm:text-[18px] text-[16px] text-taupe uppercase tracking-wider font-semibold font-poppins',
+    'sm:text-[18px] text-[16px] text-taupe uppercase tracking-wider  font-futuraHeavy ',
   sectionSubTextLight:
-    'sm:text-[18px] text-[16px] text-taupe uppercase tracking-wider font-semibold font-poppins',
+    'sm:text-[18px] text-[16px] text-taupe uppercase tracking-wider  font-futuraHeavy',
 };
 
 export { styles };

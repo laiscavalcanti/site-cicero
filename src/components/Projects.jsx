@@ -63,7 +63,7 @@ const ProjectCard = ({
               {name}
             </h2>
             <p
-              className="text-silver sm:text-[14px] text-[12px] 
+              className=" sm:text-[14px] text-[12px] 
               max-w-3xl sm:leading-[24px] leading-[18px]
               font-poppins tracking-[1px]"
             >
@@ -78,7 +78,7 @@ const ProjectCard = ({
               sm:mt-[22px] mt-[16px] hover:bg-battleGray 
               hover:text-eerieBlack transition duration-[0.2s] 
               ease-in-out"
-              onClick={() => window.open(demo, "_blank")}
+              onClick={() => window.open(demo)}
               onMouseOver={() => {
                 document
                   .querySelector(".btn-icon")
@@ -106,14 +106,14 @@ const Projects = () => {
   return (
     <div className="-mt-[6rem]">
       <motion.div variants={textVariant()}>
-        <p className={`${styles.sectionSubText} `}>Case Studies</p>
+      {/*<p className={`${styles.sectionSubText} `}>Case Studies</p> */}  
         <h2 className={`${styles.sectionHeadTextLight}`}>Projects.</h2>
       </motion.div>
 
       <div className="w-full flex">
         <motion.p
           variants={fadeIn("", "", 0.1, 1)}
-          className="mt-4 text-taupe text-[18px] max-w-3xl leading-[30px]"
+          className="mt-4 text-taupe text-2xl max-w-3xl leading-[30px]"
         >
           These projects demonstrate my expertise with practical examples of
           some of my work, including brief descriptions and links to code

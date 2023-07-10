@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { styles } from '../styles';
 import { navLinks } from '../constants';
-import { close, menu, logo, logo2, logotext } from '../assets';
+import { close, menu, logo2, } from '../assets';
 
 const Navbar = () => {
   const [active, setActive] = useState('');
@@ -36,7 +36,7 @@ const Navbar = () => {
               } hover:text-timberWolf text-[21px] font-medium font-mova 
                 uppercase tracking-[3px] cursor-pointer nav-links`}
               onClick={() => setActive(nav.title)}>
-              <a href={`#${nav.id}`}>{nav.title}</a>
+              <a href={`${nav.id}`}>{nav.title}</a>
             </li>
           ))}
           

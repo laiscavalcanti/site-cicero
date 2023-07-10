@@ -8,22 +8,24 @@ import {
   Projects,
 } from "./components";
 
-import { Home, LearningExperienceDesign, Cases } from "./pages";
+import { Home, LearningExperienceDesign } from "./pages";
 
 const App = () => {
   return (
     <>
       <Router>
         <Navbar />
-        
         <Routes>
-        <Route path="/" element={<Home />} /> {/* Rota para Home */}
+          <Route path="/" element={<Home />} /> 
           <Route path="/hero" element={<Hero />} />
           <Route path="/about" element={<About />} />
-          <Route path="/cases" element={<Cases />} />
+          <Route path="/projects" element={<Projects />} />
           <Route path="/experience" element={<Experience />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/learning-experience-design" element={<LearningExperienceDesign />} /> {/* Rota para Case */}
+          <Route
+            path="/learning-experience-design"
+            element={<LearningExperienceDesign />}
+          />
         </Routes>
       </Router>
     </>

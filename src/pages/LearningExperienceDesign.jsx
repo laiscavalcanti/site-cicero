@@ -17,13 +17,13 @@ const LearningExperienceDesign = () => {
               {/* Page header */}
               <div className="max-w-7xl mx-auto text-left pb-12 md:pb-20 md:max-w-10xl">
                 <div className="w-full flex flex-col justify-between items-start max-sm:flex-col max-md:flex-col max-md:items-start">
-                  <h1 className="text-flashWhite text-3xl font-bold">
+                  <h1 className="text-flashWhite text-5xl font-bold">
                     From Concept to Showcase: Building your First UX Design
                     Project” - Learning Experience Design
                   </h1>
                   <div className="max-w-xs pt-8"></div>
-                  <div className="w-full text-justify text-lg max-sm:text-lg ">
-                    <p className=" indent-8 mt-8 text-justify text-lg">
+                  <div className="w-full text-justify text-xl max-sm:text-xl ">
+                    <p className=" indent-8 mt-8 text-justify text-xl">
                       I designed the Curriculum and the Learning Experience for
                       an UX bootcamp tailored specifically for career changers.
                       The bootcamp was one of the client's most important
@@ -57,7 +57,7 @@ const LearningExperienceDesign = () => {
                     <h4 className="font-bold text-2xl text-left pt-4">
                       Research and Methods
                     </h4>
-                    <p className=" indent-8 mt-8 text-justify text-lg">
+                    <p className=" indent-8 mt-8 text-justify text-xl">
                       In order to accurately define the profile of a career
                       changer, which will serve as the foundation for creating
                       personas and establishing learning outcomes, I sought
@@ -87,7 +87,7 @@ const LearningExperienceDesign = () => {
                       alt=""
                       className="h-[28rem] w-[900px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                     />
-                    <p className=" indent-8 mt-8 text-justify text-lg">
+                    <p className=" indent-8 mt-8 text-justify text-xl">
                       To represent our student body, I have created a persona
                       named Kendra, who encapsulates the traits and aspirations
                       of our target audience. The image below was built with
@@ -98,7 +98,7 @@ const LearningExperienceDesign = () => {
                       alt=""
                       className="h-[32rem] w-[700px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                     />
-                    <p className=" indent-8 mt-8 text-justify text-lg">
+                    <p className=" indent-8 mt-8 text-justify text-xl">
                       Laís emphasized the significance of having a portfolio as
                       a starting point for enthusiasts to enter the professional
                       world. However, in order to achieve that, it is necessary
@@ -116,7 +116,7 @@ const LearningExperienceDesign = () => {
                       alt=""
                       className="h-[30rem] w-[700px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                     />
-                    <p className=" indent-8 mt-8 text-justify text-lg">
+                    <p className=" indent-8 mt-8 text-justify text-xl">
                       By employing the ABCD method, it was possible to craft a
                       clear and effective student outcome statement that
                       considers our target audience, desired behavior, relevant
@@ -139,7 +139,7 @@ const LearningExperienceDesign = () => {
                         relevant UX design principles".
                       </p>
                     </div>
-                    <p className=" indent-8 mt-8 text-justify text-lg">
+                    <p className=" indent-8 mt-8 text-justify text-xl">
                       Later, I divided the Learning Outcome Statement into five
                       Course Learning Outcomes (CLOs) and rephrased according to
                       Bloom's Taxonomy, covering creation, analyze, apply and
@@ -336,15 +336,15 @@ const LearningExperienceDesign = () => {
                     <h4 className="font-bold text-2xl text-left pt-4">
                       Content Development
                     </h4>
-                    <div className="w-full text-justify text-lg max-sm:text-lg ">
-                      <p className=" indent-8 mt-8 text-justify text-lg">
+                    <div className="w-full text-justify text-xl max-sm:text-xl ">
+                      <p className=" indent-8 mt-8 text-justify text-xl">
                         Welcome to "From Concept to Showcase: Building your
                         first UX Design Project". I'm thrilled to have you here
                         for this exciting Design UX course. My name is
                         [Instructor's Name], and I'll be your guide throughout
                         this journey.
                       </p>
-                      <p className=" indent-8 mt-8 text-justify text-lg">
+                      <p className=" indent-8 mt-8 text-justify text-xl">
                         I have been working in the field of UX design for over a
                         decade, collaborating with renowned companies and
                         contributing to user-centered experiences across various
@@ -353,7 +353,7 @@ const LearningExperienceDesign = () => {
                         connect with me on LinkedIn for further professional
                         networking.
                       </p>
-                      <p className=" indent-8 mt-8 text-justify text-lg">
+                      <p className=" indent-8 mt-8 text-justify text-xl">
                         First and foremost, I commend each of you for taking the
                         step towards a career in UX. This field holds immense
                         value for both the people we design for and the job
@@ -363,7 +363,7 @@ const LearningExperienceDesign = () => {
                         opportunity to make a difference through your design
                         skills.
                       </p>
-                      <p className=" indent-8 mt-8 text-justify text-lg">
+                      <p className=" indent-8 mt-8 text-justify text-xl">
                         Our main objective is to equip you with the knowledge
                         and skills needed to build a UX project from scratch.
                         Throughout the course, we'll delve into the principles,
@@ -372,14 +372,14 @@ const LearningExperienceDesign = () => {
                         real-life scenario case study, setting a solid
                         foundation for your UX career.
                       </p>
-                      <p className=" indent-8 mt-8 text-justify text-lg">
+                      <p className=" indent-8 mt-8 text-justify text-xl">
                         The course is divided into three modules. Module 1
                         focuses on user research and understanding user needs.
                         Module 2 delves into ideation, prototyping, and testing.
                         Finally, Module 3 explores the art of creating intuitive
                         and visually appealing interfaces.
                       </p>
-                      <p className=" indent-8 mt-8 text-justify text-lg">
+                      <p className=" indent-8 mt-8 text-justify text-xl">
                         At the end of the course, you'll have the opportunity to
                         showcase your skills through a final assessment. This
                         assessment requires applying what you've learned to
@@ -387,14 +387,14 @@ const LearningExperienceDesign = () => {
                         study. I'll guide you every step of the way, providing
                         valuable feedback to refine your work.
                       </p>
-                      <p className=" indent-8 mt-8 text-justify text-lg">
+                      <p className=" indent-8 mt-8 text-justify text-xl">
                         To address common insecurities in transitioning to a UX
                         career, I recommend reading the provided article. It
                         offers insights into overcoming challenges and provides
                         practical advice to boost your confidence and excel in
                         your journey as a successful UX designer.
                       </p>
-                      <p className=" indent-8 mt-8 text-justify text-lg">
+                      <p className=" indent-8 mt-8 text-justify text-xl">
                         Once again, welcome to this Design UX course! Let's dive
                         in together and explore the fascinating world of UX
                         design.
@@ -405,8 +405,8 @@ const LearningExperienceDesign = () => {
                       <h4 className="font-bold text-2xl text-left pt-4">
                         Learning Assessment
                       </h4>
-                      <div className="w-full text-justify text-lg max-sm:text-lg ">
-                        <p className=" indent-8 mt-8 text-justify text-lg">
+                      <div className="w-full text-justify text-xl max-sm:text-xl ">
+                        <p className=" indent-8 mt-8 text-justify text-xl">
                           After having learned about the principles of UX design
                           and market research in the first module, students will
                           further explore the research process for "Blossom &
@@ -416,7 +416,7 @@ const LearningExperienceDesign = () => {
                           conducting in-depth research to inform their portfolio
                           development.
                         </p>
-                        <p className=" indent-8 mt-8 text-justify text-lg">
+                        <p className=" indent-8 mt-8 text-justify text-xl">
                           The third module will concentrate on organizing and
                           structuring the documentation, as well as creating a
                           professional profile on Behance, a leading platform
@@ -427,14 +427,14 @@ const LearningExperienceDesign = () => {
                         <h4 className="font-bold text-xl text-left pt-4 ml-4">
                           Assessment: Behance Portfolio Project Documentation
                         </h4>
-                        <p className=" indent-8 mt-8 text-justify text-lg">
+                        <p className=" indent-8 mt-8 text-justify text-xl">
                           For the final assessment, students will create their
                           first project documentation based on the "Blossom &
                           Vine" scenario, showcasing their work in the form of a
                           flagship project description in their Behance
                           portfolio.
                         </p>
-                        <p className=" indent-8 mt-8 text-justify text-lg">
+                        <p className=" indent-8 mt-8 text-justify text-xl">
                           Among the numerous portfolio platforms available (such
                           as Wix, Squarespace, GoDaddy, Webflow, and others),
                           Behance was selected for compelling reasons. Firstly,
@@ -481,7 +481,7 @@ const LearningExperienceDesign = () => {
                             </li>
                           </ul>
                         </div>
-                        <p className=" indent-8 mt-8 text-justify text-lg">
+                        <p className=" indent-8 mt-8 text-justify text-xl">
                           Since designs can differ significantly in terms of
                           choices and visuals, evaluating them using a
                           quantitative metric would be counterproductive.

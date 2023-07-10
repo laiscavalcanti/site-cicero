@@ -31,31 +31,37 @@ import {
   skill2,
   skill3,
   skill4,
+  clap,
+  tea,
 } from '../assets';
 
 export const navLinks = [
   {
     id: 'about',
     title: 'About',
+    link:'/about'
   },
   {
     id: 'projects',
     title: 'Projects',
+    link:'/cases'
   },
   {
     id: 'contact',
     title: 'Contact',
+    link:'/contact'
   },
 ];
 
 const services = [
-  {
-    title: 'Instructional Design',
-    icon: skill3,
-  },
+
   {
     title: 'E-learning Development',
     icon: skill4,
+  },
+  {
+    title: 'Curriculum Design',
+    icon: skill3,
   },
   {
     title: 'Visual Design',
@@ -129,25 +135,25 @@ const technologies = [
 
 const experiences = [
   {
-    title: 'Designer Instructional',
+    title: 'Instructional Designer ',
     company_name: 'School 2You',
-    icon: coverhunt,
+    icon: clap,
     iconBg: '#333333',
     date: 'Sept 2022 → Current',
     href_link: 'https://school2you.com/',
   },
   {
-    title: 'Designer Instructional',
+    title: 'Instructional Designer',
     company_name: 'Systemic Bilingual',
-    icon: microverse,
+    icon: clap,
     iconBg: '#333333',
     date: 'May 2021 → Current',
     href_link: 'https://www.systemic.com.br/',
   },
   {
-    title: 'Teacher English',
+    title: 'Head Teacher',
     company_name: 'Instituto Brasileiro de Línguas (IBL)',
-    icon: kelhel,
+    icon: tea,
     iconBg: '#333333',
     date: 'Sep. 2017 → May 2021',
     href_link: 'https://ibl-idiomas.com.br/',
@@ -157,7 +163,7 @@ const experiences = [
 const projects = [
   {
     id: 'project-1',
-    name: 'PROJECT',
+    name: 'Curriculum Design',
     description: 'Curriculum and Learning Experience Design for a UX course',
     tags: [
       {
@@ -174,8 +180,8 @@ const projects = [
       },
     ],
     image: mockup,
-    repo: 'https://github.com/shaqdeff/KomiKult',
-    demo: 'https://shaqdeff.github.io/KomiKult/',
+    repo: '/learning-experience-design',
+    demo: '/learning-experience-design',
   },
   
   
