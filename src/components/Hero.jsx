@@ -26,7 +26,7 @@ const Hero = () => {
         sm:bg-hero bg-hero-mobile overflow-hidden"
       >
         <div
-          className={`absolute inset-0 sm:top-[250px] top-[150px] 
+          className={`absolute inset-0 max-sm:top-[75px] top-[150px] 
           lg:top-[150px] xl:top-[250px] ${styles.paddingX} 
           max-w-7xl mx-auto flex flex-row items-start
           justify-between gap-3`}
@@ -36,22 +36,22 @@ const Hero = () => {
             <div className="w-1 sm:h-80 h-40 bw-gradient sm:hidden" />
           </div>
 
-          <div>
-            <div className="flex flex-row sm:flex-col sm:w-[350px] w-[500px] ">
+          <div className="">
+            <div className="flex flex-row justify-between items-center max-sm:flex-col max-sm:items-start max-sm:w-[350px] w-[500px] ">
               <h1
                 className={`${styles.heroHeadText} text-eerieBlack font-futuraDemi`}
               >
-                Hi, I'm{" "}
-                <scan
-                  className="text-red sm:text-[90px] 
-                text-eerieBlack text-[40px] font-futuraHeavy"
-                >
-                  Cicero
-                </scan>
+                Hi, I'm
+              </h1>
+              <h1
+                className="text-red lg:text-[80px] sm:text-[80px] xs:text-[80px] text-[48px] lg:leading-[90px] mt-2
+                text-eerieBlack font-futuraHeavy"
+              >
+                Cicero
               </h1>
             </div>
             <p
-              className={`${styles.heroSubText} mt-2 text-eerieBlack font-futura w-[400px] max-sm:w-[280px]  mt-[40px]`}
+              className={`${styles.heroSubText} mt-2 text-eerieBlack font-futura w-[500px] max-sm:w-[250px]  mt-[40px]`}
             >
               As a Learning Experience Designer,
               <br className="sm:block hidden" />I love simplifying complex

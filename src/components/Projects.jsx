@@ -61,8 +61,6 @@ const ProjectCard = ({
             className="absolute bottom-0 p-8 justify-start w-full 
             flex-col bg-[rgba(122,122,122,0.5)] rounded-b-[24px] z-20"
           >
-            
-
             <h2
               className="font-bold sm:text-[32px] text-[24px] 
               text-timberWolf uppercase font-beckman sm:mt-0 -mt-[1rem]"
@@ -76,7 +74,7 @@ const ProjectCard = ({
             >
               {description}
             </p>
-            
+
             <button
               className="live-demo flex justify-center 
               sm:text-[16px] text-[14px] text-timberWolf 
@@ -98,7 +96,6 @@ const ProjectCard = ({
                   .setAttribute("src", pineapple);
               }}
             >
-            
               SHOW CASE
             </button>
           </div>
@@ -114,18 +111,17 @@ const Projects = () => {
   return (
     <div className="-mt-[6rem]">
       <motion.div variants={textVariant()}>
-      {/*<p className={`${styles.sectionSubText} `}>Case Studies</p> */}  
+        {/*<p className={`${styles.sectionSubText} `}>Case Studies</p> */}
         <h2 className={`${styles.sectionHeadTextLight}`}>Projects.</h2>
       </motion.div>
 
       <div className="w-full flex">
         <motion.p
           variants={fadeIn("", "", 0.1, 1)}
-          className="mt-4 text-taupe text-2xl max-w-3xl leading-[30px]"
+          className="mt-4 text-taupe text-[28px] max-w-3xl leading-[32px]"
         >
-          These projects demonstrate my expertise with practical examples of
-          some of my work, including brief descriptions and links to code
-          repositories and live demos.
+          Here are some pratical examples of some of my work, including brief
+          descriptions and links to code repositories and live demos.
         </motion.p>
       </div>
 

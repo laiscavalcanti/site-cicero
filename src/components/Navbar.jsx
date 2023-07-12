@@ -33,10 +33,10 @@ const Navbar = () => {
               key={nav.id}
               className={`${
                 active === nav.title ? 'text-french' : 'text-flashWhite'
-              } hover:text-timberWolf text-[21px] font-medium font-mova 
+              } hover:text-timberWolf text-[21px] font-futuraHeavy  font-bold
                 uppercase tracking-[3px] cursor-pointer nav-links`}
               onClick={() => setActive(nav.title)}>
-              <Link href={`${nav.id}`}>{nav.title}</Link>
+              <a href={`${nav.link}`}>{nav.title}</a>
             </li>
           ))}
           
@@ -67,13 +67,13 @@ const Navbar = () => {
                     key={nav.id}
                     className={`${
                       active === nav.title ? 'text-french' : 'text-flashWhite'
-                    } text-[88px] sm:text-[20px] font-bold font-arenq 
+                    } text-[88px] sm:text-[20px] font-bold font-futuraHeavy 
                       uppercase tracking-[1px] cursor-pointer`}
                     onClick={() => {
                       setToggle(!toggle);
                       setActive(nav.title);
                     }}>
-                    <a href={`#${nav.id}`}>{nav.title}</a>
+                    <a href={`${nav.link}`}>{nav.title}</a>
                   </li>
                 ))}
               </ul>

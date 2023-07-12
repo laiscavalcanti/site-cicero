@@ -2,6 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { styles } from "../styles";
 import { mockup, meet, persona, sum, chart } from "../assets/index";
+import { Link } from "react-router-dom";
 
 const LearningExperienceDesign = () => {
   return (
@@ -17,7 +18,7 @@ const LearningExperienceDesign = () => {
               {/* Page header */}
               <div className="max-w-7xl mx-auto text-left pb-12 md:pb-20 md:max-w-10xl">
                 <div className="w-full flex flex-col justify-between items-start max-sm:flex-col max-md:flex-col max-md:items-start">
-                  <h1 className="text-flashWhite text-5xl font-bold">
+                  <h1 className="text-flashWhite text-5xl font-bold font-futuraHeavy">
                     From Concept to Showcase: Building your First UX Design
                     Project” - Learning Experience Design
                   </h1>
@@ -54,7 +55,7 @@ const LearningExperienceDesign = () => {
                       alt=""
                       className="h-[28rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                     />
-                    <h4 className="font-bold text-2xl text-left pt-4">
+                    <h4 className="font-bold text-3xl text-left pt-8">
                       Research and Methods
                     </h4>
                     <p className=" indent-8 mt-8 text-justify text-xl">
@@ -62,14 +63,14 @@ const LearningExperienceDesign = () => {
                       changer, which will serve as the foundation for creating
                       personas and establishing learning outcomes, I sought
                       assistance from a Subject Matter Expert,{" "}
-                      <a
+                      <Link
                         href="https://www.linkedin.com/in/la%C3%ADs-sousa-281aa8129/"
                         target="_blank"
                         className="underline"
                       >
                         {" "}
                         Laís Sousa
-                      </a>
+                      </Link>
                       , a UX Designer with 6 years of experience in the
                       industry. Based on Laís' insights, career changers in the
                       UX field come from diverse backgrounds such as customer
@@ -152,9 +153,9 @@ const LearningExperienceDesign = () => {
                     />
                   </div>
                   <div className="relative overflow-x-auto shadow-md sm:rounded-lg">
-                    <table className="w-full text-sm text-left text-gray-200 dark:text-gray-400">
+                    <table className="w-full text-sm text-left rounded text-gray-200 dark:text-gray-400 mt-16 pb-4">
                       <colgroup></colgroup>
-                      <thead className=" w-full text-xs text-white-100 uppercase bg-gray-50 dark:bg-gray-700 ">
+                      <thead className=" w-full text-xs text-white-100 rounded uppercase bg-gray-50 dark:bg-gray-700 ">
                         <tr>
                           <th scope="col" class="px-6 py-3">
                             <span>Course title:</span>
@@ -239,7 +240,7 @@ const LearningExperienceDesign = () => {
                     </table>
                   </div>
                   <div className="relative overflow-x-auto shadow-md rounded sm:rounded-lg pt-8">
-                    <table className="w-full text-sm text-left text-gray-200 rounded dark:text-gray-400">
+                    <table className="w-full text-sm text-left text-gray-200 rounded dark:text-gray-400 mt-16 mb-8">
                       <colgroup></colgroup>
                       <thead className=" w-full text-xs text-white-100 uppercase bg-gray-50 dark:bg-gray-700 ">
                         <tr>
@@ -333,7 +334,7 @@ const LearningExperienceDesign = () => {
                     </table>
                   </div>
                   <div className="flex flex-col">
-                    <h4 className="font-bold text-2xl text-left pt-4">
+                    <h4 className="font-bold text-3xl text-left pt-8">
                       Content Development
                     </h4>
                     <div className="w-full text-justify text-xl max-sm:text-xl ">
@@ -402,7 +403,7 @@ const LearningExperienceDesign = () => {
                     </div>
                     <br></br>
                     <div className="flex flex-col">
-                      <h4 className="font-bold text-2xl text-left pt-4">
+                      <h4 className="font-bold text-3xl text-left pt-8">
                         Learning Assessment
                       </h4>
                       <div className="w-full text-justify text-xl max-sm:text-xl ">
@@ -424,7 +425,7 @@ const LearningExperienceDesign = () => {
                           effectively present their work and highlight their
                           skills to potential employers and clients.
                         </p>
-                        <h4 className="font-bold text-xl text-left pt-4 ml-4">
+                        <h4 className="font-bold text-xl text-left pt-8 ml-4">
                           Assessment: Behance Portfolio Project Documentation
                         </h4>
                         <p className=" indent-8 mt-8 text-justify text-xl">
@@ -445,7 +446,7 @@ const LearningExperienceDesign = () => {
                           Behance provides an extensive range of features
                           without any cost.
                         </p>
-                        <h4 className=" text-ls font-bold text-left pt-4 ml-4">
+                        <h4 className=" text-ls font-bold text-left pt-8 ml-4">
                           To fulfill the assignment, students are required to:
                         </h4>
                         <div>
@@ -462,7 +463,7 @@ const LearningExperienceDesign = () => {
                             </li>
                           </ul>
                         </div>
-                        <h4 className=" text-ls font-bold text-left pt-4 ml-4">
+                        <h4 className=" text-ls font-bold text-left pt-8 ml-4">
                           This final evaluation project will assess
                         </h4>
                         <div>

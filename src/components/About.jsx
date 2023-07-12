@@ -20,7 +20,7 @@ const ServiceCard = ({ index, title, icon }) => {
         className="bg-jetLight rounded-[20px] py-5 px-12 min-h-[280px] flex justify-evenly items-center flex-col"
       >
         <img src={icon} alt={title} className="w-16 h-16 object-contain" />
-        <h3 className=" text-[18px] font-bold text-center">
+        <h3 className=" text-[22px] font-bold text-center">
           {title}
         </h3>
       </div>
@@ -33,12 +33,12 @@ const About = () => {
     <div className="-mt-[6rem]">
       <motion.div variants={textVariant()}>
         {/*<p className={styles.sectionSubText}>Introduction</p>*/}
-        <h2 className={styles.sectionHeadText}>Overview.</h2>
+        <h2 className={styles.sectionHeadText}>About me.</h2>
       </motion.div>
 
       <motion.p
         variants={fadeIn("", "", 0.1, 1)}
-        className="mt-4 text-taupe text-2xl max-w-3xl leading-[30px]"
+        className="mt-4 text-taupe font-futura text-[28px] max-w-3xl leading-[32px]"
       >
         I am an enthusiast of all forms of communication, whether written,
         verbal and visual. With my skills in areas as diverse as graphic design,

@@ -23,7 +23,7 @@ const ExperienceCard = ({ experience }) => (
     }}
     date={
       <div>
-        <h3 className="text-dim text-[18px] font-bold font-beckman">
+        <h3 className="text-dim text-[18px] font-bold font-futura">
           {experience.date}
         </h3>
       </div>
@@ -47,6 +47,9 @@ const ExperienceCard = ({ experience }) => (
         style={{ margin: 0 }}>
        <a href={experience.href_link} 
         >{experience.company_name}</a> 
+      </p>
+      <p className='font-futura text-eerieBlack text-xl'>
+        {experience.description}
       </p>
     </div>
   </VerticalTimelineElement>

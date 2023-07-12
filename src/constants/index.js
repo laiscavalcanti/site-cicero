@@ -33,186 +33,186 @@ import {
   skill4,
   clap,
   tea,
-} from '../assets';
+} from "../assets";
 
 export const navLinks = [
   {
-    id: 'about',
-    title: 'About',
-    link:'/about'
+    id: "about",
+    title: "About",
+    link: "/about",
   },
   {
-    id: 'projects',
-    title: 'Projects',
-    link:'/cases'
+    id: "projects",
+    title: "Projects",
+    link: "/cases",
   },
   {
-    id: 'contact',
-    title: 'Contact',
-    link:'/contact'
+    id: "contact",
+    title: "Contact",
+    link: "/contact",
   },
 ];
 
 const services = [
-
   {
-    title: 'E-learning Development',
+    title: "E-learning Development",
     icon: skill4,
   },
   {
-    title: 'Curriculum Design',
+    title: "Curriculum Design",
     icon: skill3,
   },
   {
-    title: 'Visual Design',
+    title: "Visual Design",
     icon: skill1,
   },
   {
-    title: 'Storyboards and Mockups',
+    title: "Storyboards and Mockups",
     icon: skill2,
   },
-  
 ];
 
 const technologies = [
   {
-    name: 'HTML 5',
+    name: "HTML 5",
     icon: html,
   },
   {
-    name: 'CSS 3',
+    name: "CSS 3",
     icon: css,
   },
   {
-    name: 'JavaScript',
+    name: "JavaScript",
     icon: javascript,
   },
   {
-    name: 'TypeScript',
+    name: "TypeScript",
     icon: typescript,
   },
   {
-    name: 'React JS',
+    name: "React JS",
     icon: reactjs,
   },
   {
-    name: 'Redux Toolkit',
+    name: "Redux Toolkit",
     icon: redux,
   },
   {
-    name: 'Tailwind CSS',
+    name: "Tailwind CSS",
     icon: tailwind,
   },
   {
-    name: 'Node JS',
+    name: "Node JS",
     icon: nodejs,
   },
   {
-    name: 'Rails',
+    name: "Rails",
     icon: rubyrails,
   },
   {
-    name: 'graphql',
+    name: "graphql",
     icon: graphql,
   },
   {
-    name: 'postgresql',
+    name: "postgresql",
     icon: postgresql,
   },
   {
-    name: 'git',
+    name: "git",
     icon: git,
   },
   {
-    name: 'figma',
+    name: "figma",
     icon: figma,
   },
   {
-    name: 'docker',
+    name: "docker",
     icon: docker,
   },
 ];
 
 const experiences = [
   {
-    title: 'Instructional Designer ',
-    company_name: 'School 2You',
+    title: "e-Learning Designer",
+    company_name: "School 2You",
     icon: clap,
-    iconBg: '#333333',
-    date: 'Sept 2022 → Current',
-    href_link: 'https://school2you.com/',
+    iconBg: "#333333",
+    date: "Sept 2022 → Current",
+    href_link: "https://school2you.com/",
+    description:
+      "Designed online courses for 6th to 12th grade student Partnered with Director of Curriculum to revise content.",
   },
   {
-    title: 'Instructional Designer',
-    company_name: 'Systemic Bilingual',
+    title: "LXD and Editorial Production",
+    company_name: "Systemic Bilingual",
     icon: clap,
-    iconBg: '#333333',
-    date: 'May 2021 → Current',
-    href_link: 'https://www.systemic.com.br/',
+    iconBg: "#333333",
+    date: "May 2021 → Current",
+    href_link: "https://www.systemic.com.br/",
+    description:
+      "Partnered with SME’s to revise curriculum for elementary schools. Designed e-learning solutions to improve students’ experience.",
   },
   {
-    title: 'Head Teacher',
-    company_name: 'Instituto Brasileiro de Línguas (IBL)',
+    title: "Head Instructor",
+    company_name: "Instituto Brasileiro de Línguas (IBL)",
     icon: tea,
-    iconBg: '#333333',
-    date: 'Sep. 2017 → May 2021',
-    href_link: 'https://ibl-idiomas.com.br/',
+    iconBg: "#333333",
+    date: "Sep. 2017 → May 2021",
+    href_link: "https://ibl-idiomas.com.br/",
+    description:
+      "Selected and coached new instructors for language schools. Designed Curriculum and teaching assessments.",
   },
 ];
 
 const projects = [
   {
-    id: 'project-1',
-    name: 'Curriculum Design',
-    description: 'Curriculum and Learning Experience Design for a UX course',
+    id: "project-1",
+    name: "Curriculum Design",
+    description: "Curriculum and Learning Experience Design for a UX course",
     tags: [
       {
-        name: 'react',
-        color: 'blue-text-gradient',
+        name: "react",
+        color: "blue-text-gradient",
       },
       {
-        name: 'mongodb',
-        color: 'green-text-gradient',
+        name: "mongodb",
+        color: "green-text-gradient",
       },
       {
-        name: 'tailwind',
-        color: 'pink-text-gradient',
+        name: "tailwind",
+        color: "pink-text-gradient",
       },
     ],
     image: mockup,
-    repo: '/learning-experience-design',
-    demo: '/learning-experience-design ',
+    repo: "/learning-experience-design",
+    demo: "/learning-experience-design",
   },
-  
-  
-
-
 ];
 
 export const contactsx = [
   {
-    id: 'linkedin',
-    title: 'LINKEDIN',
-    icon:'',
-    link: '',
+    id: "linkedin",
+    title: "LINKEDIN",
+    icon: "",
+    link: "",
   },
   {
-    id: 'whatsapp',
-    title: 'WHATSAPP',
-    icon:'',
-    link: '',
+    id: "whatsapp",
+    title: "WHATSAPP",
+    icon: "",
+    link: "",
   },
   {
-    id: 'notion',
-    title: 'NOTION',
-    icon:'',
-    link: '',
+    id: "notion",
+    title: "NOTION",
+    icon: "",
+    link: "",
   },
   {
-    id: 'email',
-    title: 'EMAIL',
-    icon:'',
-    link: '',
+    id: "email",
+    title: "EMAIL",
+    icon: "",
+    link: "",
   },
 ];
 
