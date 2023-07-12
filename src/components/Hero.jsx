@@ -26,7 +26,7 @@ const Hero = () => {
         sm:bg-hero bg-hero-mobile overflow-hidden"
       >
         <div
-          className={`absolute inset-0 max-sm:top-[75px] top-[150px] 
+          className={`absolute inset-0 max-sm:top-[80px] top-[150px] 
           lg:top-[150px] xl:top-[250px] ${styles.paddingX} 
           max-w-7xl mx-auto flex flex-row items-start
           justify-between gap-3`}
@@ -37,7 +37,7 @@ const Hero = () => {
           </div>
 
           <div className="">
-            <div className="flex flex-row justify-between items-center max-sm:flex-col max-sm:items-start max-sm:w-[350px] w-[500px] ">
+            <div className="flex flex-row justify-between items-center max-sm:flex-col max-sm:items-start max-sm:w-[350px] w-[485px] ">
               <h1
                 className={`${styles.heroHeadText} text-eerieBlack font-futuraDemi`}
               >
