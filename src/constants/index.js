@@ -140,7 +140,7 @@ const experiences = [
     date: "Sept 2022 → Current",
     href_link: "https://school2you.com/",
     description:
-      "Designed online courses for 6th to 12th grade student Partnered with Director of Curriculum to revise content.",
+      "Designed online open courses for 6th to 12th grade student. Partnered with Director of Curriculum to revise content.",
   },
   {
     title: "LXD and Editorial Production",

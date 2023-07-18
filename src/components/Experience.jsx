@@ -120,7 +120,7 @@ const Experience = () => {
                   .querySelector('.download-btn')
                   .setAttribute('src', download);
               }}>
-              MY RESUME
+              FULL RESUME
               <img
                 src={download}
                 alt="download"

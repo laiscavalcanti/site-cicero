@@ -42,7 +42,7 @@ const Contact = ({ contact }) => {
                 <a href="mailto:cicero.n.marra@gmail.com" target="_blank" className="hover:text-red max-sm:mb-4">
                   Email
                 </a>
-                <a href="" target="_blank" className="hover:text-red max-sm:mb-4">
+                <a href="https://wa.me/5582999465230" target="_blank" className="hover:text-red max-sm:mb-4">
                   Whatsapp
                 </a>
               </li>

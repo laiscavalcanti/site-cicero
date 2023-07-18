@@ -118,7 +118,7 @@ const Projects = () => {
       <div className="w-full flex">
         <motion.p
           variants={fadeIn("", "", 0.1, 1)}
-          className="mt-4 text-taupe text-[28px] max-w-3xl leading-[32px]"
+          className="mt-4 text-futura text-[28px] max-w-3xl leading-[32px]"
         >
           Here are some pratical examples of some of my work, including brief
           descriptions and links to code repositories and live demos.

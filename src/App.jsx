@@ -8,7 +8,7 @@ import {
   Projects,
 } from "./components";
 
-import { Home, LearningExperienceDesign } from "./pages";
+import { Home, LearningExperienceDesign, Cases } from "./pages";
 
 const App = () => {
   return (
@@ -19,7 +19,7 @@ const App = () => {
           <Route path="/" element={<Home />} /> 
           <Route path="/hero" element={<Hero />} />
           <Route path="/about" element={<About />} />
-          <Route path="/projects" element={<Projects />} />
+          <Route path="/cases" element={<Cases />} />
           <Route path="/experience" element={<Experience />} />
           <Route path="/contact" element={<Contact />} />
           <Route

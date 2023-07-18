@@ -36,7 +36,7 @@ const Navbar = () => {
               } hover:text-timberWolf text-[21px] font-futuraHeavy  font-bold
                 uppercase tracking-[3px] cursor-pointer nav-links`}
               onClick={() => setActive(nav.title)}>
-              <a href={`${nav.link}`}>{nav.title}</a>
+              <Link to={`${nav.link}`}>{nav.title}</Link>
             </li>
           ))}
           
@@ -73,7 +73,8 @@ const Navbar = () => {
                       setToggle(!toggle);
                       setActive(nav.title);
                     }}>
-                    <a href={`${nav.link}`}>{nav.title}</a>
+                    <Link to={`${nav.link}`}>{nav.title}</Link>
+                   
                   </li>
                 ))}
               </ul>
