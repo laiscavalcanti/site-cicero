@@ -211,6 +211,29 @@ const projects = [
     repo: "/systemic-bilingual",
     demo: "/systemic-bilingual",
   },
+  {
+    id: "project-3",
+    name: "Canva Online",
+    description:
+      "Online open education plataform “School2you” based in Argyle, Texas.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: mockup,
+    repo: "/canva-online",
+    demo: "/canva-online",
+  },
 ];
 
 export const contactsx = [

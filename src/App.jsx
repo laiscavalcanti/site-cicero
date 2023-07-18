@@ -8,7 +8,7 @@ import {
   Projects,
 } from "./components";
 
-import { Home, LearningExperienceDesign, Cases, SystemicBilingual } from "./pages";
+import { Home, LearningExperienceDesign, Cases, SystemicBilingual, CanvaOnline } from "./pages";
 
 const App = () => {
   return (
@@ -29,6 +29,10 @@ const App = () => {
            <Route
             path="/systemic-bilingual"
             element={<SystemicBilingual />}
+          />
+           <Route
+            path="/canva-online"
+            element={<CanvaOnline />}
           />
         </Routes>
       </Router>
