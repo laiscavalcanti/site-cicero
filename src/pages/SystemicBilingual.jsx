@@ -1,0 +1,72 @@
+import React from "react";
+import { motion } from "framer-motion";
+import { styles } from "../styles";
+import { mockup, meet, persona, sum, chart } from "../assets/index";
+import { Link } from "react-router-dom";
+
+const SystemicBilingual = () => {
+  return (
+    <body className="color-flashWhite">
+      <div className="mt-[6rem] relative z-0 ">
+        <main className="grow bg-flashWhite">
+          {/*  Page illustration */}
+          <div
+            className="relative max-w-6xl mx-auto h-0 pointer-events-none"
+            aria-hidden="true"
+          >
+            <div className="max-w-5xl mx-auto px-4 sm:px-6 m-8">
+              <div className="pt-16 pb-12 md:pt-10 md:pb-20">
+                {/* Page header */}
+                <div className="max-w-7xl mx-auto text-left pb-12 md:pb-20 md:max-w-10xl">
+                  <div className="w-full text-left flex flex-col justify-between items-start max-sm:flex-col max-md:flex-col max-md:items-start">
+                    <h1 className="text-flashWhite text-5xl font-bold font-futuraHeavy">
+                      Systemic Bilingual
+                    </h1>
+                    <div className="max-w-xs pt-8"></div>
+                    <div className="w-full text-left font-futura text-xl max-sm:text-xl ">
+                      <p className="  mt-8  text-xl">
+                        Since 2021, I have been working as a Instructional
+                        Designer and Content Reviewer for one of Brazil's most
+                        recognized bilingual teaching franchises. The position
+                        allowed me to be involved in all stages of the learning
+                        process, including reviewing written material aligned
+                        with the Official Brazilian Curriculum (BNCC) and
+                        designing classroom and online activities in partnership
+                        with Subject Matter Experts.
+                      </p>
+                      <br></br>
+                      <div className="flex ">
+                        <p className="font-bold mr-4">Audience:</p>{" "}
+                        <p>6th to 12th grade students.</p>
+                      </div>
+                      <div className="flex ">
+                        <p className="font-bold mr-4">Responsibilities:</p>
+                        <p>
+                          Curriculum Design, Instructional Design, eLearning
+                          Development, Content Revision.
+                        </p>
+                      </div>
+                      <div className="flex ">
+                        <p className="font-bold mr-4">
+                          Authoring eLearning Softwares:{" "}
+                        </p>
+                        <p>Canva, Adobe Cloud, Issuu and H5P.</p>
+                      </div>
+                      <img
+                        src={mockup}
+                        alt=""
+                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </body>
+  );
+};
+
+export default SystemicBilingual;

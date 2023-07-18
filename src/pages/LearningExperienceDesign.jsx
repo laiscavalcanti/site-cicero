@@ -24,7 +24,7 @@ const LearningExperienceDesign = () => {
                       Project” - Learning Experience Design
                     </h1>
                     <div className="max-w-xs pt-8"></div>
-                    <div className="w-full text-left text-xl max-sm:text-xl ">
+                    <div className="w-full text-left font-futura text-xl max-sm:text-xl ">
                       <p className="  mt-8  text-xl">
                         I designed the Curriculum and the Learning Experience
                         for a UX bootcamp tailored specifically for career
@@ -156,10 +156,10 @@ const LearningExperienceDesign = () => {
                         className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                     </div>
-                    <h4 className="font-bold text-3xl text-left pt-8">
+                    <h4 className="font-futura font-bold text-3xl text-left pt-8">
                         Conclusions
                       </h4>
-                      <div className="w-full  text-xl max-sm:text-xl ">
+                      <div className="w-full font-futura text-xl max-sm:text-xl ">
                         <p className="  mt-8  text-xl">
                           The course will be designed for individuals looking to
                           transition into a career in UX, although career
@@ -428,7 +428,7 @@ const LearningExperienceDesign = () => {
                         */}
                     
                       <br></br>
-                      <div className="flex flex-col">
+                      <div className="flex flex-col font-futura">
                         <h4 className="font-bold text-3xl text-left pt-8">
                           Learning Assessment
                         </h4>

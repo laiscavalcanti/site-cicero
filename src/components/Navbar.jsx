@@ -1,45 +1,54 @@
-import React, { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { styles } from '../styles';
-import { navLinks } from '../constants';
-import { close, menu, logo2, } from '../assets';
+import React, { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+import { styles } from "../styles";
+import { navLinks } from "../constants";
+import { close, menu, logo2 } from "../assets";
 
 const Navbar = () => {
-  const [active, setActive] = useState('');
+  const [active, setActive] = useState("");
   const [toggle, setToggle] = useState(false);
 
   return (
     <nav
       className={`${styles.paddingX} w-full flex items-center py-2 fixed 
-      top-0 z-20 bg-red sm:opacity-[0.97] xxs:h-[12vh]`}>
+      top-0 z-20 bg-red sm:opacity-[0.97] xxs:h-[12vh]`}
+    >
       <div className="w-full flex justify-between items-center max-w-7xl mx-auto">
         <Link
           to="/"
           className="flex items-center gap-2"
           onClick={() => {
-            setActive('');
+            setActive("");
             window.scrollTo(0, 0);
-          }}>
+          }}
+        >
           <img
             src={logo2} // your logo comes here
             alt="logo"
             className="sm:w-[60px] sm:h-[60px] w-[50px] h-[50px] object-contain"
           />
-
         </Link>
         <ul className="list-none hidden sm:flex flex-row gap-14 mt-2">
           {navLinks.map((nav) => (
             <li
               key={nav.id}
               className={`${
-                active === nav.title ? 'text-french' : 'text-flashWhite'
+                active === nav.title ? "text-french" : "text-flashWhite"
               } hover:text-timberWolf text-[21px] font-futuraHeavy  font-bold
                 uppercase tracking-[3px] cursor-pointer nav-links`}
-              onClick={() => setActive(nav.title)}>
-              <Link to={`${nav.link}`}>{nav.title}</Link>
+              onClick={() => setActive(nav.title) }
+            >
+              <a
+                href={`/${nav.id}`}
+                onClick={() => {
+                  setActive("");
+                  window.scrollTo(nav.link);
+                }}
+              >
+                {nav.title}
+              </a>
             </li>
           ))}
-          
         </ul>
 
         {/* mobile */}
@@ -48,8 +57,9 @@ const Navbar = () => {
             <div
               className={`p-6 bg-red opacity-[0.98] absolute 
                 top-0 left-0 w-screen h-[100vh] z-10 menu ${
-                  toggle ? 'menu-open' : 'menu-close'
-                }`}>
+                  toggle ? "menu-open" : "menu-close"
+                }`}
+            >
               <div className="flex justify-end">
                 <img
                   src={close}
@@ -60,21 +70,22 @@ const Navbar = () => {
               </div>
               <ul
                 className="list-none flex flex-col -gap-[1rem] 
-                items-start justify-end mt-[10rem] -ml-[35px]">
+                items-start justify-end mt-[10rem] -ml-[35px]"
+              >
                 {navLinks.map((nav) => (
                   <li
                     id={nav.id}
                     key={nav.id}
                     className={`${
-                      active === nav.title ? 'text-french' : 'text-flashWhite'
+                      active === nav.title ? "text-french" : "text-flashWhite"
                     } text-[88px] sm:text-[20px] font-bold font-futuraHeavy 
                       uppercase tracking-[1px] cursor-pointer`}
                     onClick={() => {
                       setToggle(!toggle);
                       setActive(nav.title);
-                    }}>
+                    }}
+                  >
                     <Link to={`${nav.link}`}>{nav.title}</Link>
-                   
                   </li>
                 ))}
               </ul>

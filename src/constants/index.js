@@ -39,17 +39,17 @@ export const navLinks = [
   {
     id: "about",
     title: "About",
-    link: "/about",
+    link: "0, 500",
   },
   {
-    id: "projects",
+    id: "cases",
     title: "Projects",
-    link: "/cases",
+    link: "0, 700",
   },
   {
     id: "contact",
     title: "Contact",
-    link: "/contact",
+    link: "0, 900",
   },
 ];
 
@@ -186,6 +186,30 @@ const projects = [
     image: mockup,
     repo: "/learning-experience-design",
     demo: "/learning-experience-design",
+    
+  },
+  {
+    id: "project-2",
+    name: "Systemic Bilingual",
+    description:
+      "I have been working as a Instructional Designer and Content Reviewer for one of Brazil's most recognized bilingual teaching franchises",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: mockup,
+    repo: "/systemic-bilingual",
+    demo: "/systemic-bilingual",
   },
 ];
 
