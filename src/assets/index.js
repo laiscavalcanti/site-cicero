@@ -61,6 +61,18 @@ import math from "./projects/math-magicians.png";
 import movie from "./projects/movie-metro.png";
 import nyeusi from "./projects/nyeusi.png";
 import space from "./projects/space-hub.png";
+import systemic from "./projects/systemic.png";
+import projectb from "./projects/projectb.png";
+
+import img1 from "./projects/01.png";
+import img2 from "./projects/02.png";
+import img3 from "./projects/03.png";
+import img4 from "./projects/04.png";
+import img5 from "./projects/05.png";
+import img6 from "./projects/05.png";
+
+import videos from "./projects/video.mp4";
+import systemicvideos from "./projects/systemicvideos.mp4"
 
 export {
   chart,
@@ -119,4 +131,14 @@ export {
   cicero2,
   clap,
   tea,
+  systemic,
+  videos,
+  projectb,
+  systemicvideos,
+  img1,
+  img2,
+  img3,
+  img4,
+  img5,
+  img6,
 };

@@ -1,7 +1,19 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { styles } from "../styles";
-import { mockup, meet, persona, sum, chart } from "../assets/index";
+import {
+  mockup,
+  meet,
+  persona,
+  sum,
+  chart,
+  img1,
+  img4,
+  img3,
+  img2,
+  img5,
+  img6,
+} from "../assets/index";
 import { Link } from "react-router-dom";
 
 const LearningExperienceDesign = () => {
@@ -157,219 +169,62 @@ const LearningExperienceDesign = () => {
                       />
                     </div>
                     <h4 className="font-futura font-bold text-3xl text-left pt-8">
-                        Conclusions
-                      </h4>
-                      <div className="w-full font-futura text-xl max-sm:text-xl ">
-                        <p className="  mt-8  text-xl">
-                          The course will be designed for individuals looking to
-                          transition into a career in UX, although career
-                          starters were also welcome to participate. Recognizing
-                          that the target audience has limited free time, and
-                          considering the course's duration of 10 hours, it is
-                          crucial for the content to be concise and focused,
-                          allowing parallel presentation of UX design principles
-                          alongside practical activities. Therefore, the
-                          ultimate goal of the course is for students to
-                          document their first project base on a real-life
-                          scenario and include it in their initial portfolio. By
-                          the end, participants will have gained the necessary
-                          skills to pursue entry-level positions in the UX
-                          field. Next, I transcribe the outline of our
-                          Curriculum plan for the bootcamp, along with
-                          audiovisual resources and procedures, as well as their
-                          alignment with module and course outcomes.
-                        </p>
-                        </div>
-                    <div className="relative overflow-x-auto shadow-md sm:rounded-lg">
-                      <table className="w-full text-sm text-left rounded text-gray-200 dark:text-gray-400 mt-16 pb-4">
-                        <colgroup></colgroup>
-                        <thead className=" w-full text-xs text-white-100 rounded uppercase bg-gray-50 dark:bg-gray-700 ">
-                          <tr>
-                            <th scope="col" class="px-6 py-3">
-                              <span>Course title:</span>
-                            </th>
-                            <th>
-                              <span>
-                                "From Concept to Showcase: Building your first
-                                UX Design Project"
-                              </span>
-                            </th>
-                          </tr>
-                        </thead>
-                        <tbody className="">
-                          <tr className="bg-white  dark:bg-gray-800 ">
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>Course learning outcomes:</span>
-                            </td>
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>
-                                CLO1: Organize and present documentation for a
-                                portfolio that demonstrates discoveries,
-                                accomplishments, and learnings derived from
-                                practical work.<br></br>CLO2: Evaluate and apply
-                                the foundational principles of UX design to
-                                effectively address each pillar of the
-                                discipline.
-                                <br></br>CLO3: Apply critical thinking skills to
-                                identify opportunities and evaluate the user
-                                experience in digital products.<br></br>CLO4:
-                                Analyze and establish connections between user
-                                experience and various business areas.<br></br>
-                                CLO5: Comprehend and employ strategies to
-                                facilitate idea generation and conduct effective
-                                testing methods.
-                              </span>
-                            </td>
-                          </tr>
-                          <tr className=" w-auto bg-white  dark:bg-gray-700 ">
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>Learner persona:</span>
-                            </td>
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>
-                                Career changers: Mid-career professional working
-                                in a field in which they earned a degree, now
-                                seeking a change. They have practical business
-                                experience, but not much technical expertise and
-                                are looking by solving skills deficit through
-                                training;<br></br>Career starters: Graduates
-                                with basic qualifications who lack employability
-                                and digital skills and have limited practical
-                                experience as well as limited professional
-                                networks
-                              </span>
-                            </td>
-                          </tr>
-                          <tr className=" w-auto bg-white  dark:bg-gray-800 ">
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>Skills acquired:</span>
-                            </td>
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>
-                                Fundamentals of UX design, Identifying users in
-                                UX, UX design work environment, UX research, CSD
-                                Matrix, Project Documentation, Flagship project
-                                Construction.
-                              </span>
-                            </td>
-                          </tr>
-                          <tr className=" w-auto bg-white  dark:bg-gray-700 ">
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>Course assessment:</span>
-                            </td>
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>
-                                Build their first project documentation for a
-                                flagship project that showcases their work and
-                                serves as a valuable addition to their
-                                portfolio.
-                              </span>
-                            </td>
-                          </tr>
-                        </tbody>
-                      </table>
+                      Conclusions
+                    </h4>
+                    <div className="w-full font-futura text-xl max-sm:text-xl ">
+                      <p className="  mt-8  text-xl">
+                        The course will be designed for individuals looking to
+                        transition into a career in UX, although career starters
+                        were also welcome to participate. Recognizing that the
+                        target audience has limited free time, and considering
+                        the course's duration of 10 hours, it is crucial for the
+                        content to be concise and focused, allowing parallel
+                        presentation of UX design principles alongside practical
+                        activities. Therefore, the ultimate goal of the course
+                        is for students to document their first project base on
+                        a real-life scenario and include it in their initial
+                        portfolio. By the end, participants will have gained the
+                        necessary skills to pursue entry-level positions in the
+                        UX field. Next, I transcribe the outline of our
+                        Curriculum plan for the bootcamp, along with audiovisual
+                        resources and procedures, as well as their alignment
+                        with module and course outcomes.
+                      </p>
                     </div>
-                    <div className="relative overflow-x-auto shadow-md rounded sm:rounded-lg pt-8">
-                      <table className="w-full text-sm text-left text-gray-200 rounded dark:text-gray-400 mt-16 mb-8">
-                        <colgroup></colgroup>
-                        <thead className=" w-full text-xs text-white-100 uppercase bg-gray-50 dark:bg-gray-700 ">
-                          <tr>
-                            <th scope="col" class="px-6 py-3">
-                              <span>Module:</span>
-                            </th>
-                            <th>
-                              <span>"Module 1 - Exploring the UX Field"</span>
-                            </th>
-                          </tr>
-                        </thead>
-                        <tbody>
-                          <tr className="w-auto bg-white  dark:bg-gray-800">
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>Title:</span>
-                            </td>
-                            <td>
-                              <span>
-                                Unveiling UX Design Fundamentals: Market
-                                Research and CSD Analysis
-                              </span>
-                            </td>
-                          </tr>
-                          <tr className="w-auto bg-white  dark:bg-gray-700">
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>Module learning outcomes:</span>
-                            </td>
-                            <td>
-                              <span>
-                                MLO1: Understand the foundational concepts of UX
-                                design, including the multidimensional nature of
-                                experiences and the distinction between clients
-                                and users.<br></br>MLO2: Apply research
-                                techniques to gather and analyze market data,
-                                utilizing tools to visualize the competitive
-                                landscape.MLO3: Develop essential project-based
-                                skills by conducting market research,
-                                constructing a CSD Matrix, and presenting
-                                findings for a real-life scenario like "Blossom
-                                Vine" Plant Shop.
-                              </span>
-                            </td>
-                          </tr>
-                          <tr className="w-auto bg-white  dark:bg-gray-800">
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>Content type</span>
-                            </td>
-                            <td>
-                              <span>Topic</span>
-                            </td>
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>Topic outline:</span>
-                            </td>
-                            <td>
-                              <span>LO alignment:</span>
-                            </td>
-                          </tr>
-                          <tr className="w-auto bg-white  dark:bg-gray-700">
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>Introduction Video (5 min)</span>
-                            </td>
-                            <td>
-                              <span>
-                                Welcome students;<br></br>Instructor
-                                self-presentation;<br></br>Motivation;<br></br>
-                                Overall course objective;<br></br>Course
-                                overview;
-                                <br></br>Present the following article.
-                              </span>
-                            </td>
-                          </tr>
-                          <tr className="w-auto bg-white  dark:bg-gray-800">
-                            <td className="px-6 py-4 font-medium text-gray-900 whitespace-pre-wrap dark:text-white">
-                              <span>Support Text (15 min)</span>
-                            </td>
-                            <td>
-                              <span>
-                                Article: “Overcoming Insecurities in
-                                Transitioning to a Career in UX Design”
-                              </span>
-                            </td>
-                            <td>
-                              <span>
-                                Common Insecurities in Transitioning to UX
-                                Design
-                                <br></br>Applying a Growth Mindset;<br></br>
-                                Comprehending Knowledge Gaps;<br></br>
-                                Constructing a Professional Network;<br></br>
-                                Strategies for Continuous Learning;<br></br>
-                                Important links.
-                              </span>
-                            </td>
-                          </tr>
-                        </tbody>
-                      </table>
+                    <div className="relative overflow-x-auto shadow-md sm:rounded-lg">
+                      <img
+                        src={img1}
+                        alt=""
+                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                      />
+                      <img
+                        src={img2}
+                        alt=""
+                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                      />
+                      <img
+                        src={img3}
+                        alt=""
+                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                      />
+                      <img
+                        src={img4}
+                        alt=""
+                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                      />
+                      <img
+                        src={img5}
+                        alt=""
+                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                      />
+                      <img
+                        src={img6}
+                        alt=""
+                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                      />
                     </div>
                     <div className="flex flex-col">
-                    
-                        {/* 
+                      {/* 
                         <p className="  mt-8  text-xl">
                           I have been working in the field of UX design for over
                           a decade, collaborating with renowned companies and
@@ -426,7 +281,7 @@ const LearningExperienceDesign = () => {
                           UX design.
                         </p>
                         */}
-                    
+
                       <br></br>
                       <div className="flex flex-col font-futura">
                         <h4 className="font-bold text-3xl text-left pt-8">

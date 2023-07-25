@@ -1,8 +1,10 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { styles } from "../styles";
-import { mockup, meet, persona, sum, chart } from "../assets/index";
+import { projectb } from "../assets/index";
 import { Link } from "react-router-dom";
+
+import video from "../assets/projects/video.mp4";
 
 const CanvaOnline = () => {
   return (
@@ -22,6 +24,29 @@ const CanvaOnline = () => {
                     <h1 className="text-flashWhite text-5xl font-bold font-futuraHeavy">
                       Canva Online Courses for “School2you”
                     </h1>
+                    <img
+                      src={projectb}
+                      alt=""
+                      className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                    />
+                    <div className="flex ">
+                      <p className="font-bold mr-4">Audience:</p>{" "}
+                      <p>6th to 12th grade students.</p>
+                    </div>
+                    <div className="flex ">
+                      <p className="font-bold mr-4">Responsibilities:</p>
+                      <p>
+                        Curriculum Design, Instructional Design, eLearning
+                        Development, Content Revision.
+                      </p>
+                    </div>
+                    <div className="flex ">
+                      <p className="font-bold mr-4">
+                        Authoring eLearning Softwares:{" "}
+                      </p>
+                      <p>Canva, Adobe Cloud, Issuu and H5P.</p>
+                    </div>
+
                     <div className="max-w-xs pt-8"></div>
                     <div className="w-full text-left font-futura text-xl max-sm:text-xl ">
                       <p className="  mt-8  text-xl">
@@ -31,28 +56,9 @@ const CanvaOnline = () => {
                         Texas.
                       </p>
                       <br></br>
-                      <div className="flex ">
-                        <p className="font-bold mr-4">Audience:</p>{" "}
-                        <p>6th to 12th grade students.</p>
-                      </div>
-                      <div className="flex ">
-                        <p className="font-bold mr-4">Responsibilities:</p>
-                        <p>
-                          Curriculum Design, Instructional Design, eLearning
-                          Development, Content Revision.
-                        </p>
-                      </div>
-                      <div className="flex ">
-                        <p className="font-bold mr-4">
-                          Authoring eLearning Softwares:{" "}
-                        </p>
-                        <p>Canva, Adobe Cloud, Issuu and H5P.</p>
-                      </div>
-                      <img
-                        src={mockup}
-                        alt=""
-                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
-                      />
+                      <video className="" controls autoPlay>
+                        <source src={video} type="video/mp4" />
+                      </video>
                     </div>
                   </div>
                 </div>

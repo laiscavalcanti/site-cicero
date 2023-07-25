@@ -1,7 +1,9 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { styles } from "../styles";
-import { mockup, meet, persona, sum, chart } from "../assets/index";
+import { mockup, systemic, videos } from "../assets/index";
+
+import systemicvideos from "../assets/projects/systemicvideos.mp4";
 import { Link } from "react-router-dom";
 
 const SystemicBilingual = () => {
@@ -23,17 +25,12 @@ const SystemicBilingual = () => {
                       Systemic Bilingual
                     </h1>
                     <div className="max-w-xs pt-8"></div>
+                    <img
+                      src={systemic}
+                      alt=""
+                      className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                    />
                     <div className="w-full text-left font-futura text-xl max-sm:text-xl ">
-                      <p className="  mt-8  text-xl">
-                        Since 2021, I have been working as a Instructional
-                        Designer and Content Reviewer for one of Brazil's most
-                        recognized bilingual teaching franchises. The position
-                        allowed me to be involved in all stages of the learning
-                        process, including reviewing written material aligned
-                        with the Official Brazilian Curriculum (BNCC) and
-                        designing classroom and online activities in partnership
-                        with Subject Matter Experts.
-                      </p>
                       <br></br>
                       <div className="flex ">
                         <p className="font-bold mr-4">Audience:</p>{" "}
@@ -52,11 +49,22 @@ const SystemicBilingual = () => {
                         </p>
                         <p>Canva, Adobe Cloud, Issuu and H5P.</p>
                       </div>
-                      <img
-                        src={mockup}
-                        alt=""
-                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
-                      />
+                      <p className="mt-8  text-xl">
+                        Since 2021, I have been working as a Instructional
+                        Designer and Content Reviewer for one of Brazil's most
+                        recognized bilingual teaching franchises. The position
+                        allowed me to be involved in all stages of the learning
+                        process, including reviewing written material aligned
+                        with the Official Brazilian Curriculum (BNCC) and
+                        designing classroom and online activities in partnership
+                        with Subject Matter Experts.
+                      </p>
+                      <br></br>
+
+                    
+                      <video className="" controls autoPlay>
+                        <source src={systemicvideos} type="video/mp4" />
+                      </video>
                     </div>
                   </div>
                 </div>

@@ -33,6 +33,8 @@ import {
   skill4,
   clap,
   tea,
+  projectb,
+  systemic,
 } from "../assets";
 
 export const navLinks = [
@@ -207,7 +209,7 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: mockup,
+    image: systemic,
     repo: "/systemic-bilingual",
     demo: "/systemic-bilingual",
   },
@@ -230,7 +232,7 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: mockup,
+    image: projectb,
     repo: "/canva-online",
     demo: "/canva-online",
   },
