@@ -36,8 +36,8 @@ const LearningExperienceDesign = () => {
                       Project” - Learning Experience Design
                     </h1>
                     <div className="max-w-xs pt-8"></div>
-                    <div className="w-full text-left font-futura text-xl max-sm:text-xl ">
-                      <p className="  mt-8  text-xl">
+                    <div className="w-full text-left font-futura text-2xl max-sm:text-2xl ">
+                      <p className="  mt-8  text-2xl">
                         I designed the Curriculum and the Learning Experience
                         for a UX bootcamp tailored specifically for career
                         changers. The bootcamp was one of the client's most
@@ -66,12 +66,12 @@ const LearningExperienceDesign = () => {
                       <img
                         src={mockup}
                         alt=""
-                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <h4 className="font-bold text-3xl text-left pt-8">
                         Research and Methods
                       </h4>
-                      <p className="  mt-8  text-xl">
+                      <p className="  mt-8  text-2xl">
                         In order to accurately define the profile of a career
                         changer, which will serve as the foundation for creating
                         personas and establishing learning outcomes, I sought
@@ -99,9 +99,9 @@ const LearningExperienceDesign = () => {
                       <img
                         src={meet}
                         alt=""
-                        className="h-[30rem] w-[900px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
-                      <p className="  mt-8  text-xl">
+                      <p className="  mt-8  text-2xl">
                         To represent our student body, I have created a persona
                         named Kendra, who encapsulates the traits and
                         aspirations of our target audience. The image below was
@@ -110,9 +110,9 @@ const LearningExperienceDesign = () => {
                       <img
                         src={persona}
                         alt=""
-                        className="h-[32rem] w-[700px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[36rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
-                      <p className="  mt-8  text-xl">
+                      <p className="  mt-8  text-2xl">
                         Laís emphasized the significance of having a portfolio
                         as a starting point for enthusiasts to enter the
                         professional world. However, in order to achieve that,
@@ -129,9 +129,9 @@ const LearningExperienceDesign = () => {
                       <img
                         src={chart}
                         alt=""
-                        className="h-[30rem] w-[700px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[30rem] w-[600px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
-                      <p className="  mt-8  text-xl">
+                      <p className="  mt-8  text-2xl">
                         By employing the ABCD method, it was possible to craft a
                         clear and effective student outcome statement that
                         considers our target audience, desired behavior,
@@ -155,7 +155,7 @@ const LearningExperienceDesign = () => {
                           skills and applying relevant UX design principles".
                         </p>
                       </div>
-                      <p className="  mt-8  text-xl">
+                      <p className="  mt-8  text-2xl">
                         Later, I divided the Learning Outcome Statement into
                         five Course Learning Outcomes (CLOs) and rephrased
                         according to Bloom's Taxonomy, covering creation,
@@ -165,14 +165,14 @@ const LearningExperienceDesign = () => {
                       <img
                         src={sum}
                         alt=""
-                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                     </div>
                     <h4 className="font-futura font-bold text-3xl text-left pt-8">
                       Conclusions
                     </h4>
-                    <div className="w-full font-futura text-xl max-sm:text-xl ">
-                      <p className="  mt-8  text-xl">
+                    <div className="w-full font-futura text-2xl max-sm:text-2xl ">
+                      <p className="  mt-8  text-2xl">
                         The course will be designed for individuals looking to
                         transition into a career in UX, although career starters
                         were also welcome to participate. Recognizing that the
@@ -195,37 +195,37 @@ const LearningExperienceDesign = () => {
                       <img
                         src={img1}
                         alt=""
-                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <img
                         src={img2}
                         alt=""
-                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <img
                         src={img3}
                         alt=""
-                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <img
                         src={img4}
                         alt=""
-                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <img
                         src={img5}
                         alt=""
-                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <img
                         src={img6}
                         alt=""
-                        className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                     </div>
                     <div className="flex flex-col">
                       {/* 
-                        <p className="  mt-8  text-xl">
+                        <p className="  mt-8  text-2xl">
                           I have been working in the field of UX design for over
                           a decade, collaborating with renowned companies and
                           contributing to user-centered experiences across
@@ -234,7 +234,7 @@ const LearningExperienceDesign = () => {
                           also connect with me on LinkedIn for further
                           professional networking.
                         </p>
-                        <p className="  mt-8  text-xl">
+                        <p className="  mt-8  text-2xl">
                           First and foremost, I commend each of you for taking
                           the step towards a career in UX. This field holds
                           immense value for both the people we design for and
@@ -244,7 +244,7 @@ const LearningExperienceDesign = () => {
                           opportunity to make a difference through your design
                           skills.
                         </p>
-                        <p className="  mt-8  text-xl">
+                        <p className="  mt-8  text-2xl">
                           Our main objective is to equip you with the knowledge
                           and skills needed to build a UX project from scratch.
                           Throughout the course, we'll delve into the
@@ -253,14 +253,14 @@ const LearningExperienceDesign = () => {
                           these concepts to a real-life scenario case study,
                           setting a solid foundation for your UX career.
                         </p>
-                        <p className="  mt-8  text-xl">
+                        <p className="  mt-8  text-2xl">
                           The course is divided into three modules. Module 1
                           focuses on user research and understanding user needs.
                           Module 2 delves into ideation, prototyping, and
                           testing. Finally, Module 3 explores the art of
                           creating intuitive and visually appealing interfaces.
                         </p>
-                        <p className="  mt-8  text-xl">
+                        <p className="  mt-8  text-2xl">
                           At the end of the course, you'll have the opportunity
                           to showcase your skills through a final assessment.
                           This assessment requires applying what you've learned
@@ -268,14 +268,14 @@ const LearningExperienceDesign = () => {
                           case study. I'll guide you every step of the way,
                           providing valuable feedback to refine your work.
                         </p>
-                        <p className="  mt-8  text-xl">
+                        <p className="  mt-8  text-2xl">
                           To address common insecurities in transitioning to a
                           UX career, I recommend reading the provided article.
                           It offers insights into overcoming challenges and
                           provides practical advice to boost your confidence and
                           excel in your journey as a successful UX designer.
                         </p>
-                        <p className="  mt-8  text-xl">
+                        <p className="  mt-8  text-2xl">
                           Once again, welcome to this Design UX course! Let's
                           dive in together and explore the fascinating world of
                           UX design.
@@ -287,8 +287,8 @@ const LearningExperienceDesign = () => {
                         <h4 className="font-bold text-3xl text-left pt-8">
                           Learning Assessment
                         </h4>
-                        <div className="w-full  text-xl max-sm:text-xl ">
-                          <p className="  mt-8  text-xl">
+                        <div className="w-full  text-2xl max-sm:text-2xl ">
+                          <p className="  mt-8  text-2xl">
                             After having learned about the principles of UX
                             design and market research in the first module,
                             students will further explore the research process
@@ -298,7 +298,7 @@ const LearningExperienceDesign = () => {
                             design principles and conducting in-depth research
                             to inform their portfolio development.
                           </p>
-                          <p className="  mt-8  text-xl">
+                          <p className="  mt-8  text-2xl">
                             The third module will concentrate on organizing and
                             structuring the documentation, as well as creating a
                             professional profile on Behance, a leading platform
@@ -363,7 +363,7 @@ const LearningExperienceDesign = () => {
                               </li>
                             </ul>
                           </div>
-                          <p className="  mt-8  text-xl">
+                          <p className="  mt-8  text-2xl">
                             Since designs can differ significantly in terms of
                             choices and visuals, evaluating them using a
                             quantitative metric would be counterproductive.

@@ -27,29 +27,31 @@ const CanvaOnline = () => {
                     <img
                       src={projectb}
                       alt=""
-                      className="h-[30rem] w-[800px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                      className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                     />
-                    <div className="flex ">
-                      <p className="font-bold mr-4">Audience:</p>{" "}
-                      <p>6th to 12th grade students.</p>
+                    <div className="w-full text-left font-futura text-2xl max-sm:text-xl ">
+                      <br></br>
+                      <div className="flex ">
+                        <p className="font-bold mr-4">Audience:</p>{" "}
+                        <p>6th to 12th grade students.</p>
+                      </div>
+                      <div className="flex ">
+                        <p className="font-bold mr-4">Responsibilities:</p>
+                        <p>
+                          Curriculum Design, Instructional Design, eLearning
+                          Development, Content Revision.
+                        </p>
+                      </div>
+                      <div className="flex ">
+                        <p className="font-bold mr-4">
+                          Authoring eLearning Softwares:{" "}
+                        </p>
+                        <p>Canva, Adobe Cloud, Issuu and H5P.</p>
+                      </div>
                     </div>
-                    <div className="flex ">
-                      <p className="font-bold mr-4">Responsibilities:</p>
-                      <p>
-                        Curriculum Design, Instructional Design, eLearning
-                        Development, Content Revision.
-                      </p>
-                    </div>
-                    <div className="flex ">
-                      <p className="font-bold mr-4">
-                        Authoring eLearning Softwares:{" "}
-                      </p>
-                      <p>Canva, Adobe Cloud, Issuu and H5P.</p>
-                    </div>
-
                     <div className="max-w-xs pt-8"></div>
-                    <div className="w-full text-left font-futura text-xl max-sm:text-xl ">
-                      <p className="  mt-8  text-xl">
+                    <div className="w-full text-left font-futura text-2xl max-sm:text-xl ">
+                      <p className="  mt-8  text-2xl">
                         Since 2021 I have been designing online courses as well
                         as revising content and designing visuals for an online
                         open education plataform “School2you” based in Argyle,
