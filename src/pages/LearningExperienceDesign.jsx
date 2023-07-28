@@ -66,7 +66,7 @@ const LearningExperienceDesign = () => {
                       <img
                         src={mockup}
                         alt=""
-                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <h4 className="font-bold text-3xl text-left pt-8">
                         Research and Methods
@@ -99,7 +99,7 @@ const LearningExperienceDesign = () => {
                       <img
                         src={meet}
                         alt=""
-                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[34rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <p className="  mt-8  text-2xl">
                         To represent our student body, I have created a persona
@@ -165,7 +165,7 @@ const LearningExperienceDesign = () => {
                       <img
                         src={sum}
                         alt=""
-                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                     </div>
                     <h4 className="font-futura font-bold text-3xl text-left pt-8">
@@ -195,32 +195,32 @@ const LearningExperienceDesign = () => {
                       <img
                         src={img1}
                         alt=""
-                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <img
                         src={img2}
                         alt=""
-                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <img
                         src={img3}
                         alt=""
-                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <img
                         src={img4}
                         alt=""
-                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <img
                         src={img5}
                         alt=""
-                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <img
                         src={img6}
                         alt=""
-                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                     </div>
                     <div className="flex flex-col">

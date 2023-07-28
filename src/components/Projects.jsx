@@ -22,6 +22,11 @@ const ProjectCard = ({
 
   const handleButtonClick = () => {
     navigate(demo);
+    window.scroll({
+      top: 0,
+      left: 0,
+      behavior: "smooth",
+    });
   };
 
   return (

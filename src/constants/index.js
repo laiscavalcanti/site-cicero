@@ -44,7 +44,7 @@ export const navLinks = [
     link: "0, 500",
   },
   {
-    id: "cases",
+    id: "projects",
     title: "Projects",
     link: "0, 700",
   },

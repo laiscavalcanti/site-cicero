@@ -53,7 +53,7 @@ const Hero = () => {
             <p
               className={`${styles.heroSubText} mt-2 text-eerieBlack font-futura w-[500px] max-sm:w-[250px]  mt-[40px]`}
             >
-              As a Learning Experience Designer,
+              As an Instructional Designer,
               <br className="sm:block hidden" /> I love simplifying complex
               information and fostering positive impacts on people's lives
               through education.

@@ -39,7 +39,7 @@ const About = () => {
         className="mt-4 text-taupe font-futura text-[28px] max-w-3xl leading-[32px]"
       >
         I am an enthusiast of all forms of communication, including written,
-        verbal, and visual. With my skills in areas such as graphic design,
+        verbal, and visual. With my skills in visual design,
         project management, and teaching, I aim to translate your needs into
         unforgettable learning experiences.
       </motion.p>

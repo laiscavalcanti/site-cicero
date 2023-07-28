@@ -27,7 +27,7 @@ const CanvaOnline = () => {
                     <img
                       src={projectb}
                       alt=""
-                      className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                      className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                     />
                     <div className="w-full text-left font-futura text-2xl max-sm:text-xl ">
                       <br></br>

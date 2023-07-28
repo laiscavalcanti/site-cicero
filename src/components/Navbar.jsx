@@ -33,20 +33,12 @@ const Navbar = () => {
             <li
               key={nav.id}
               className={`${
-                active === nav.title ? "text-french" : "text-flashWhite"
-              } hover:text-timberWolf text-[21px] font-futuraHeavy  font-bold
+                active === nav.title ? "text-french" : "text-eerieBlack"
+              } hover:text-timberWolf text-[21px] font-futuraHeavy font-bold text-flashWhite
                 uppercase tracking-[3px] cursor-pointer nav-links`}
-              onClick={() => setActive(nav.title) }
+              onClick={() => setActive(nav.title)}
             >
-              <a
-                href={`/${nav.id}`}
-                onClick={() => {
-                  setActive("");
-                  window.scrollTo(nav.link);
-                }}
-              >
-                {nav.title}
-              </a>
+              <a href={`#${nav.id}`}>{nav.title}</a>
             </li>
           ))}
         </ul>
