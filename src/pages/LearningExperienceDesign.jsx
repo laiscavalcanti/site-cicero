@@ -110,7 +110,7 @@ const LearningExperienceDesign = () => {
                       <img
                         src={persona}
                         alt=""
-                        className="h-[36rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[44rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <p className="  mt-8  text-2xl">
                         Laís emphasized the significance of having a portfolio
@@ -309,14 +309,14 @@ const LearningExperienceDesign = () => {
                           <h4 className="font-bold text-xl text-left pt-8 ml-4">
                             Assessment: Behance Portfolio Project Documentation
                           </h4>
-                          <p className="  mt-8  text-xl">
+                          <p className="  mt-8  text-2xl">
                             For the final assessment, students will create their
                             first project documentation based on the "Blossom &
                             Vine" scenario, showcasing their work in the form of
                             a flagship project description in their Behance
                             portfolio.
                           </p>
-                          <p className="  mt-8  text-xl">
+                          <p className="  mt-8   text-2xl">
                             Among the numerous portfolio platforms available
                             (such as Wix, Squarespace, GoDaddy, Webflow, and
                             others), Behance was selected for compelling
