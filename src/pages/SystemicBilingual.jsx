@@ -25,7 +25,7 @@ const SystemicBilingual = () => {
             Go Home
           </Link>
           <a
-            to="/canva-online"
+            href="/canva-online"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
               setActive("");
