@@ -57,7 +57,7 @@ const LearningExperienceDesign = () => {
                 {/* Page header */}
                 <div className="max-w-7xl mx-auto text-left pb-12 md:pb-20 md:max-w-10xl">
                   <div className="w-full text-left flex flex-col justify-between items-start max-sm:flex-col max-md:flex-col max-md:items-start">
-                    <h1 className="text-flashWhite text-5xl font-bold font-futuraHeavy">
+                    <h1 className="text-flashWhite text-5xl  font-futuraHeavy">
                       From Concept to Showcase: Building your First UX Design
                       Project - Learning Experience Design
                     </h1>
@@ -76,14 +76,14 @@ const LearningExperienceDesign = () => {
                       </p>
                       <br></br>
                       <div className="flex ">
-                        <p className="font-bold mr-4">Audience:</p>{" "}
+                        <p className=" mr-4 font-futuraHeavy">Audience:</p>{" "}
                         <p>
                           Career changers, young adults seeking to land a new
                           role in UX.
                         </p>
                       </div>
                       <div className="flex ">
-                        <p className="font-bold mr-4">Responsibilities:</p>
+                        <p className=" mr-4 font-futuraHeavy">Responsibilities:</p>
                         <p>
                           Curriculum Design, Instructional Design, eLearning
                           Development.
@@ -94,7 +94,7 @@ const LearningExperienceDesign = () => {
                         alt=""
                         className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
-                      <h4 className="font-bold text-5xl text-left pt-8">
+                      <h4 className=" text-5xl text-left pt-8 font-futuraHeavy">
                         Research and Methods
                       </h4>
                       <p className="  mt-8  text-2xl">
@@ -169,7 +169,7 @@ const LearningExperienceDesign = () => {
                       <br></br>
 
                       <div className=" border-2 p-3 border-solid rounded border-white">
-                        <p className="font-bold mr-4">
+                        <p className=" mr-4 font-futuraHeavy">
                           Learning Outcome Statement:
                         </p>
                         <p className="italic">
@@ -194,7 +194,7 @@ const LearningExperienceDesign = () => {
                         className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                     </div>
-                    <h4 className="font-futura font-bold text-5xl text-left pt-8">
+                    <h4 className="font-futura  text-5xl text-left pt-8 font-futuraHeavy">
                       Conclusions
                     </h4>
                     <div className="w-full font-futura text-2xl max-sm:text-2xl ">
@@ -310,11 +310,11 @@ const LearningExperienceDesign = () => {
 
                       <br></br>
                       <div className="flex flex-col font-futura">
-                        <h4 className="font-bold text-5xl text-left pt-8">
+                        <h4 className=" text-5xl text-left pt-8 font-futuraHeavy">
                           Learning Assessment
                         </h4>
                         <div className="w-full  text-2xl max-sm:text-2xl ">
-                          <p className="  mt-8  text-2xl">
+                         {/** <p className="  mt-8  text-2xl">
                             After having learned about the principles of UX
                             design and market research in the first module,
                             students will further explore the research process
@@ -333,9 +333,9 @@ const LearningExperienceDesign = () => {
                             their skills to potential employers and clients.
                           </p>
                           <br></br>
-                          <h4 className="font-bold text-3xl text-left">
+                          <h4 className=" text-3xl text-left">
                             Assessment: Behance Portfolio Project Documentation
-                          </h4>
+                          </h4> **/}
                           <p className="  mt-8  text-2xl">
                             For the final assessment, students will create their
                             first project documentation based on the "Blossom &
@@ -343,7 +343,7 @@ const LearningExperienceDesign = () => {
                             a flagship project description in their Behance
                             portfolio.
                           </p>
-                          <p className="  mt-8   text-2xl">
+                         {/*  <p className="  mt-8   text-2xl">
                             Among the numerous portfolio platforms available
                             (such as Wix, Squarespace, GoDaddy, Webflow, and
                             others), Behance was selected for compelling
@@ -353,9 +353,9 @@ const LearningExperienceDesign = () => {
                             navigate, making the learning curve relatively low
                             for users. Lastly, Behance provides an extensive
                             range of features without any cost.
-                          </p>
+                          </p> */}
                           <br></br>
-                          <h4 className="font-bold text-3xl text-left ">
+                          <h4 className=" text-3xl text-left font-futuraHeavy ">
                             To fulfill the assignment, students are required to:
                           </h4>
                           <div>
@@ -373,7 +373,7 @@ const LearningExperienceDesign = () => {
                             </ul>
                           </div>
                           <br></br>
-                          <h4 className="  text-3xl font-bold text-left ">
+                          <h4 className="  text-3xl  text-left font-futuraHeavy">
                             This final evaluation project will assess
                           </h4>
                           <div>

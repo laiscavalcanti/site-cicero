@@ -77,7 +77,7 @@ const Navbar = () => {
                       setActive(nav.title);
                     }}
                   >
-                    <Link to={`${nav.link}`}>{nav.title}</Link>
+                     <a href={`#${nav.id}`}>{nav.title}</a>
                   </li>
                 ))}
               </ul>
