@@ -20,7 +20,7 @@ const styles = {
   heroHeadText:
     "font-black text-eerieBlack lg:text-[80px] sm:text-[80px] xs:text-[80px] text-[48px] lg:leading-[90px] mt-2",
   heroSubText:
-    "text-eerieBlack font-medium lg:text-[30px] max-sm:text-[20px] xs:text-[20px] text-[16px] lg:leading-[34px]",
+    "text-eerieBlack font-medium lg:text-[30px] max-sm:text-[17px] xs:text-[20px] lg:leading-[34px]",
 
   sectionHeadText:
     "text-eerieBlack font-black font-futuraHeavy  md:text-[60px] sm:text-[48px] xs:text-[40px] text-[30px] ",

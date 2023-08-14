@@ -9,6 +9,33 @@ import video from "../assets/projects/video.mp4";
 const CanvaOnline = () => {
   return (
     <body className="color-flashWhite">
+         <nav
+        className={`${styles.paddingX} font-futura w-full flex items-center py-7 fixed 
+      top-0 z-20 bg-red sm:opacity-[0.97] xxs:h-[12vh]`}
+      >
+        <div className="w-full flex justify-between items-center max-w-7xl mx-auto">
+          <Link
+            to="/"
+            className="flex items-center gap-2 font-bold underline"
+            onClick={() => {
+              setActive("");
+              window.scrollTo(0, 0);
+            }}
+          >
+            Go Home
+          </Link>
+          <Link
+            to="/learning-experience-design"
+            className="flex items-center gap-2 font-bold underline"
+            onClick={() => {
+              setActive("");
+              window.scrollTo(0, 0);
+            }}
+          >
+            See Previous Project
+          </Link>
+        </div>
+      </nav>
       <div className="mt-[6rem] relative z-0 ">
         <main className="grow bg-flashWhite">
           {/*  Page illustration */}

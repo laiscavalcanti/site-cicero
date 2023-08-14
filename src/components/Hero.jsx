@@ -37,7 +37,7 @@ const Hero = () => {
           </div>
 
           <div className="">
-            <div className="flex flex-row justify-between items-center max-sm:flex-col max-sm:items-start max-sm:w-[350px] w-[485px] ">
+            <div className="flex flex-row justify-between items-center max-sm:flex-col max-sm:items-start max-sm: w-[485px]">
               <h1
                 className={`${styles.heroHeadText} text-eerieBlack font-futuraDemi`}
               >
@@ -51,7 +51,7 @@ const Hero = () => {
               </h1>
             </div>
             <p
-              className={`${styles.heroSubText} mt-2 text-eerieBlack font-futura w-[500px] max-sm:w-[250px]  mt-[40px]`}
+              className={`${styles.heroSubText} mt-2 text-eerieBlack font-futura w-[500px] max-sm:w-[170px]  mt-[5px]`}
             >
               As an Instructional Designer,
               <br className="sm:block hidden" /> I love simplifying complex

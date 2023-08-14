@@ -9,6 +9,33 @@ import { Link } from "react-router-dom";
 const SystemicBilingual = () => {
   return (
     <body className="color-flashWhite">
+         <nav
+        className={`${styles.paddingX}font-futura w-full flex items-center py-7 fixed 
+      top-0 z-20 bg-red sm:opacity-[0.97] xxs:h-[12vh]`}
+      >
+        <div className="w-full flex justify-between items-center max-w-7xl mx-auto">
+          <Link
+            to="/"
+            className="flex items-center gap-2 font-bold underline"
+            onClick={() => {
+              setActive("");
+              window.scrollTo(0, 0);
+            }}
+          >
+            Go Home
+          </Link>
+          <Link
+            to="/canva-online"
+            className="flex items-center gap-2 font-bold underline"
+            onClick={() => {
+              setActive("");
+              window.scrollTo(0, 0);
+            }}
+          >
+            See Next Project
+          </Link>
+        </div>
+      </nav>
       <div className="mt-[6rem] relative z-0 ">
         <main className="grow bg-flashWhite">
           {/*  Page illustration */}
@@ -28,7 +55,7 @@ const SystemicBilingual = () => {
                     <img
                       src={systemic}
                       alt=""
-                      className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                      className="h-[40rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                     />
                     <div className="w-full text-left font-futura text-2xl max-sm:text-xl ">
                       <br></br>

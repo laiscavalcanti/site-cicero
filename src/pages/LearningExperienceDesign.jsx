@@ -16,9 +16,37 @@ import {
 } from "../assets/index";
 import { Link } from "react-router-dom";
 
+
 const LearningExperienceDesign = () => {
   return (
     <body className="color-flashWhite">
+      <nav
+        className={`${styles.paddingX} font-futura w-full flex items-center py-7 fixed 
+      top-0 z-20 bg-red sm:opacity-[0.97] xxs:h-[12vh]`}
+      >
+        <div className="w-full flex justify-between items-center max-w-7xl mx-auto">
+          <Link
+            to="/"
+            className="flex items-center gap-2 font-bold underline"
+            onClick={() => {
+              setActive("");
+              window.scrollTo(0, 0);
+            }}
+          >
+            Go Home
+          </Link>
+          <Link
+            to="/systemic-bilingual"
+            className="flex items-center gap-2 font-bold underline"
+            onClick={() => {
+              setActive("");
+              window.scrollTo(0, 0);
+            }}
+          >
+            See Next Project
+          </Link>
+        </div>
+      </nav>
       <div className="mt-[6rem] relative z-0 ">
         <main className="grow bg-flashWhite">
           {/*  Page illustration */}
@@ -33,7 +61,7 @@ const LearningExperienceDesign = () => {
                   <div className="w-full text-left flex flex-col justify-between items-start max-sm:flex-col max-md:flex-col max-md:items-start">
                     <h1 className="text-flashWhite text-5xl font-bold font-futuraHeavy">
                       From Concept to Showcase: Building your First UX Design
-                      Project” - Learning Experience Design
+                      Project - Learning Experience Design
                     </h1>
                     <div className="max-w-xs pt-8"></div>
                     <div className="w-full text-left font-futura text-2xl max-sm:text-2xl ">
@@ -68,7 +96,7 @@ const LearningExperienceDesign = () => {
                         alt=""
                         className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
-                      <h4 className="font-bold text-3xl text-left pt-8">
+                      <h4 className="font-bold text-5xl text-left pt-8">
                         Research and Methods
                       </h4>
                       <p className="  mt-8  text-2xl">
@@ -99,7 +127,7 @@ const LearningExperienceDesign = () => {
                       <img
                         src={meet}
                         alt=""
-                        className="h-[34rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[32rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <p className="  mt-8  text-2xl">
                         To represent our student body, I have created a persona
@@ -168,7 +196,7 @@ const LearningExperienceDesign = () => {
                         className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                     </div>
-                    <h4 className="font-futura font-bold text-3xl text-left pt-8">
+                    <h4 className="font-futura font-bold text-5xl text-left pt-8">
                       Conclusions
                     </h4>
                     <div className="w-full font-futura text-2xl max-sm:text-2xl ">
@@ -284,7 +312,7 @@ const LearningExperienceDesign = () => {
 
                       <br></br>
                       <div className="flex flex-col font-futura">
-                        <h4 className="font-bold text-3xl text-left pt-8">
+                        <h4 className="font-bold text-5xl text-left pt-8">
                           Learning Assessment
                         </h4>
                         <div className="w-full  text-2xl max-sm:text-2xl ">
@@ -306,7 +334,8 @@ const LearningExperienceDesign = () => {
                             to effectively present their work and highlight
                             their skills to potential employers and clients.
                           </p>
-                          <h4 className="font-bold text-xl text-left pt-8 ml-4">
+                          <br></br>
+                          <h4 className="font-bold text-3xl text-left">
                             Assessment: Behance Portfolio Project Documentation
                           </h4>
                           <p className="  mt-8  text-2xl">
@@ -327,7 +356,8 @@ const LearningExperienceDesign = () => {
                             for users. Lastly, Behance provides an extensive
                             range of features without any cost.
                           </p>
-                          <h4 className=" text-ls font-bold text-left pt-8 ml-4">
+                          <br></br>
+                          <h4 className="font-bold text-3xl text-left ">
                             To fulfill the assignment, students are required to:
                           </h4>
                           <div>
@@ -344,7 +374,8 @@ const LearningExperienceDesign = () => {
                               </li>
                             </ul>
                           </div>
-                          <h4 className=" text-ls font-bold text-left pt-8 ml-4">
+                          <br></br>
+                          <h4 className="  text-3xl font-bold text-left ">
                             This final evaluation project will assess
                           </h4>
                           <div>

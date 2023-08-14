@@ -4,8 +4,7 @@ import {
   Contact,
   Experience,
   Hero,
-  Navbar,
-  Projects,
+
 } from "./components";
 
 import { Home, LearningExperienceDesign, Cases, SystemicBilingual, CanvaOnline } from "./pages";
@@ -14,7 +13,7 @@ const App = () => {
   return (
     <>
       <Router>
-        
+      
         <Routes>
           <Route path="/" element={<Home />} /> 
           <Route path="/hero" element={<Hero />} />
