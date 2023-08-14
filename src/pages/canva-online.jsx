@@ -18,17 +18,15 @@ const CanvaOnline = () => {
             to="/"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
-              setActive("");
               window.scrollTo(0, 0);
             }}
           >
-            Go Home
+            Home
           </Link>
           <Link
             to="/learning-experience-design"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
-              setActive("");
               window.scrollTo(0, 0);
             }}
           >

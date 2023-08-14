@@ -51,7 +51,7 @@ const Hero = () => {
               </h1>
             </div>
             <p
-              className={`${styles.heroSubText} mt-2 text-eerieBlack font-futura w-[500px] max-sm:w-[170px]  mt-[5px]`}
+              className={`${styles.heroSubText} mt-2 text-eerieBlack font-futura w-[500px] mt-[60px] max-sm:w-[170px]  max-sm:mt-[5px]`}
             >
               As an Instructional Designer,
               <br className="sm:block hidden" /> I love simplifying complex

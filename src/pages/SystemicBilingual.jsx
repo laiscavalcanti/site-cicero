@@ -4,36 +4,35 @@ import { styles } from "../styles";
 import { mockup, systemic, videos } from "../assets/index";
 
 import systemicvideos from "../assets/projects/systemicvideos.mp4";
-import { Link } from "react-router-dom";
+import { Link, Routes, Route, Router } from "react-router-dom";
 
 const SystemicBilingual = () => {
   return (
     <body className="color-flashWhite">
       <nav
-         className={`${styles.paddingX} font-futura w-full flex items-center py-7 fixed 
+        className={`${styles.paddingX} font-futura w-full flex items-center py-7 fixed 
          top-0 z-20 bg-red sm:opacity-[0.97] xxs:h-[12vh]`}
       >
-          <div className="w-full flex justify-between items-center max-w-7xl mx-auto">
+        <div className="w-full flex justify-between items-center max-w-7xl mx-auto">
           <Link
             to="/"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
-              setActive("");
               window.scrollTo(0, 0);
             }}
           >
-            Go Home
+            Home
           </Link>
-          <a
-            href="/canva-online"
+
+          <Link
+            to="/canva-online"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
-              setActive("");
               window.scrollTo(0, 0);
             }}
           >
             See Next Project
-          </a>
+          </Link>
         </div>
       </nav>
       <div className="mt-[6rem] relative z-0 ">
