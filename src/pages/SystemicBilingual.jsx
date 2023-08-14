@@ -9,11 +9,11 @@ import { Link } from "react-router-dom";
 const SystemicBilingual = () => {
   return (
     <body className="color-flashWhite">
-         <nav
-        className={`${styles.paddingX}font-futura w-full flex items-center py-7 fixed 
-      top-0 z-20 bg-red sm:opacity-[0.97] xxs:h-[12vh]`}
+      <nav
+         className={`${styles.paddingX} font-futura w-full flex items-center py-7 fixed 
+         top-0 z-20 bg-red sm:opacity-[0.97] xxs:h-[12vh]`}
       >
-        <div className="w-full flex justify-between items-center max-w-7xl mx-auto">
+          <div className="w-full flex justify-between items-center max-w-7xl mx-auto">
           <Link
             to="/"
             className="flex items-center gap-2 font-bold underline"
@@ -24,7 +24,7 @@ const SystemicBilingual = () => {
           >
             Go Home
           </Link>
-          <Link
+          <a
             to="/canva-online"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
@@ -33,7 +33,7 @@ const SystemicBilingual = () => {
             }}
           >
             See Next Project
-          </Link>
+          </a>
         </div>
       </nav>
       <div className="mt-[6rem] relative z-0 ">
@@ -88,7 +88,6 @@ const SystemicBilingual = () => {
                       </p>
                       <br></br>
 
-                    
                       <video className="" controls autoPlay>
                         <source src={systemicvideos} type="video/mp4" />
                       </video>
