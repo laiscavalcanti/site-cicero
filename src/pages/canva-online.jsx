@@ -83,7 +83,7 @@ const CanvaOnline = () => {
                         Texas.
                       </p>
                       <br></br>
-                      <video className="" controls autoPlay>
+                      <video className="" controls autoPlay muted>
                         <source src={video} type="video/mp4" />
                       </video>
                     </div>
