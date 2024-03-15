@@ -110,7 +110,7 @@ const Minotaur = () => {
                       <img
                         src={mino2}
                         alt=""
-                        className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[40rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <br></br>
                       <h4 className="font-futura  text-4xl text-left pt-8 font-futuraHeavy">
@@ -127,7 +127,7 @@ const Minotaur = () => {
                       <img
                         src={mino4}
                         alt=""
-                        className="h-[30rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[28rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <br></br>
                       <h4 className="font-futura  text-4xl text-left pt-8 font-futuraHeavy">
@@ -150,7 +150,7 @@ const Minotaur = () => {
                       <img
                         src={mino5}
                         alt=""
-                        className="h-[36rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <div className="w-full font-futura text-2xl max-sm:text-2xl ">
                         <p className="  mt-8  text-2xl">
@@ -162,7 +162,7 @@ const Minotaur = () => {
                       <img
                         src={mino6}
                         alt=""
-                        className="h-[36rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <div className="w-full font-futura text-2xl max-sm:text-2xl ">
                         <p className="  mt-8  text-2xl">
@@ -175,7 +175,7 @@ const Minotaur = () => {
                         <img
                           src={mino7}
                           alt=""
-                          className="h-[36rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                          className="h-[38rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                         />
                       </div>
                       <br></br>
@@ -197,9 +197,9 @@ const Minotaur = () => {
                         </p>
                       </div>
                       <img
-                        src={mino4}
+                        src={mino3}
                         alt=""
-                        className="h-[30rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
+                        className="h-[31rem] w-[1000px] my-8 rounded max-sm:h-[16rem] m-auto max-sm:my-4"
                       />
                       <div className="w-full font-futura text-2xl max-sm:text-2xl ">
                         <p className="  mt-8  text-2xl">
