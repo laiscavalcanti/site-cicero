@@ -42,8 +42,6 @@ import redux from "./tech/redux.png";
 import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
 import graphql from "./tech/graphql.png";
-import postgresql from "./tech/postgresql.png";
-import rubyrails from "./tech/rubyrails.png";
 
 import coverhunt from "./company/coverhunt.png";
 import dcc from "./company/dcc.png";
@@ -70,6 +68,14 @@ import img3 from "./projects/03.png";
 import img4 from "./projects/04.png";
 import img5 from "./projects/05.png";
 import img6 from "./projects/05.png";
+
+import mino1 from "./projects/home-mino.png";
+import mino2 from "./projects/Storyboard_minotaur.jpg";
+import mino3 from "./projects/storyline.jpg";
+import mino4 from "./projects/style_minotaur.jpg";
+import mino5 from "./projects/mino1.jpg";
+import mino6 from "./projects/mino2.jpg";
+import mino7 from "./projects/mino3.jpg";
 
 import videos from "./projects/video.mp4";
 import systemicvideos from "./projects/systemicvideos.mp4"
@@ -107,8 +113,8 @@ export {
   html,
   javascript,
   nodejs,
-  postgresql,
-  rubyrails,
+
+ 
   reactjs,
   redux,
   tailwind,
@@ -141,4 +147,11 @@ export {
   img4,
   img5,
   img6,
+  mino1,
+  mino2,
+  mino3,
+  mino4,
+  mino5,
+  mino6,
+  mino7
 };

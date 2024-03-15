@@ -24,7 +24,7 @@ const CanvaOnline = () => {
             Home
           </Link>
           <Link
-            to="/learning-experience-design"
+            to="/minotaur"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
               window.scrollTo(0, 0);

@@ -14,19 +14,11 @@ import {
   git,
   figma,
   docker,
-  postgresql,
-  rubyrails,
+
+
   graphql,
   mockup,
-  leaderboard,
-  math,
-  movie,
-  nyeusi,
-  space,
-  coverhunt,
-  dcc,
-  kelhel,
-  microverse,
+
   skill1,
   skill2,
   skill3,
@@ -35,6 +27,7 @@ import {
   tea,
   projectb,
   systemic,
+  mino1
 } from "../assets";
 
 export const navLinks = [
@@ -104,18 +97,12 @@ const technologies = [
     name: "Node JS",
     icon: nodejs,
   },
-  {
-    name: "Rails",
-    icon: rubyrails,
-  },
+
   {
     name: "graphql",
     icon: graphql,
   },
-  {
-    name: "postgresql",
-    icon: postgresql,
-  },
+
   {
     name: "git",
     icon: git,
@@ -132,24 +119,34 @@ const technologies = [
 
 const experiences = [
   {
-    title: "e-Learning Designer",
-    company_name: "School 2You",
+    title: "Instructional Designer",
+    company_name: "Percepta",
     icon: clap,
     iconBg: "#333333",
-    date: "Sept 2022 → Current",
+    date: "Nov 2023 → Current",
     href_link: "https://school2you.com/",
     description:
-      "Designed online open courses for 6th to 12th grade student. Partnered with Director of Curriculum to revise content.",
+      "Crafted learning programs for automotive industry clients. Collaborated with experts to develop technical course for CRM. Partnered with Director of Curriculum to revise content.",
   },
   {
-    title: "LXD and Editorial Production",
+    title: "Instructional Designer",
     company_name: "Systemic Bilingual",
     icon: clap,
     iconBg: "#333333",
-    date: "May 2021 → Current",
+    date: "May 2021 → Nov 2023",
     href_link: "https://www.systemic.com.br/",
     description:
       "Partnered with SME’s to revise curriculum for elementary schools. Designed e-learning solutions to improve students’ experience.",
+  },
+  {
+    title: "Instructional Designer",
+    company_name: "School2You",
+    icon: tea,
+    iconBg: "#333333",
+    date: "Sept 2022 → May 2023",
+    href_link: "https://ibl-idiomas.com.br/",
+    description:
+      "Designed online open courses for 6th to 12th grade student. Partnered with Director of Curriculum to revise content.",
   },
   {
     title: "Head Instructor",
@@ -160,7 +157,7 @@ const experiences = [
     href_link: "https://ibl-idiomas.com.br/",
     description:
       "Selected and coached new instructors for language schools. Designed Curriculum and teaching assessments.",
-  },
+  }
 ];
 
 const projects = [
@@ -188,7 +185,7 @@ const projects = [
     
   },
   {
-    id: "project-2",
+    id: "project-4",
     name: "Systemic Bilingual",
     description:
       "I have been working as a Instructional Designer and Content Reviewer for one of Brazil's most recognized bilingual teaching franchises",
@@ -233,7 +230,32 @@ const projects = [
     repo: "/canva-online",
     demo: "/canva-online",
   },
+  {
+    id: "project-2",
+    name: "ARTICULATE STORYLINE",
+    description:
+      "The Quest of the Minotaur - An Interactive Mythological Adventure",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: mino1,
+    repo: "/minotaur",
+    demo: "/minotaur",
+  },
 ];
+
+
 
 export const contactsx = [
   {

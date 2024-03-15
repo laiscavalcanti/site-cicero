@@ -106,7 +106,7 @@ const Experience = () => {
               ease-in-out"
               onClick={() =>
                 window.open(
-                  'https://suave-fragrance-0b7.notion.site/Hey-there-I-m-Cicero-1928913aaa1341d597bcc63f5b76b94c', //paste the link to your resume here
+                  '../../public/RESUME-CICERO-NOGUEIRA.pdf', //paste the link to your resume here
                   '_blank'
                 )
               }

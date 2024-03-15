@@ -19,8 +19,6 @@ const Home = () => {
         <About />
       </div>
 
-      
-
       <Projects />
 
       <div
