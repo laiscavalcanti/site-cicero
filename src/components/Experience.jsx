@@ -106,7 +106,7 @@ const Experience = () => {
               ease-in-out"
               onClick={() =>
                 window.open(
-                  '../../public/RESUME-CICERO-NOGUEIRA.pdf', //paste the link to your resume here
+                  '../RESUME-CICERO-NOGUEIRA.pdf', //paste the link to your resume here
                   '_blank'
                 )
               }
