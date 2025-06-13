@@ -27,7 +27,8 @@ import {
   tea,
   projectb,
   systemic,
-  mino1
+  mino1,
+  bala01
 } from "../assets";
 
 export const navLinks = [
@@ -229,6 +230,29 @@ const projects = [
     image: projectb,
     repo: "/canva-online",
     demo: "/canva-online",
+  },
+   {
+    id: "project-5",
+    name: "Bala de Prata",
+    description:
+      "A novel about the challenges of schooling and personalized learning.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: bala01,
+    repo: "/bala-de-prata",
+    demo: "/bala-de-prata",
   },
   {
     id: "project-2",

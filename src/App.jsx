@@ -7,7 +7,8 @@ import {
   Cases,
   SystemicBilingual,
   CanvaOnline,
-  Minotaur
+  Minotaur,
+  BaladePrata
 } from "./pages";
 
 const App = () => {
@@ -28,6 +29,7 @@ const App = () => {
           <Route path="/systemic-bilingual" element={<SystemicBilingual />} />
           <Route path="/canva-online" element={<CanvaOnline />} />
           <Route path="/Minotaur" element={<Minotaur />} />
+          <Route path="/bala-de-prata" element={<BaladePrata />} />
         </Routes>
       </Router>
     </>

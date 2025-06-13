@@ -77,6 +77,9 @@ import mino5 from "./projects/mino1.jpg";
 import mino6 from "./projects/mino2.jpg";
 import mino7 from "./projects/mino3.jpg";
 
+import bala01 from "./projects/bala01.jpg";
+import bala02 from "./projects/bala02.jpg";
+
 import videos from "./projects/video.mp4";
 import systemicvideos from "./projects/systemicvideos.mp4"
 
@@ -153,5 +156,7 @@ export {
   mino4,
   mino5,
   mino6,
-  mino7
+  mino7,
+  bala01,
+  bala02
 };
