@@ -396,13 +396,12 @@ const Automobile = () => {
                           </p>
                         </div>
                       </div>
-                      7
+                      <div>
+                      <p className=" text-4xl text-left pt-8 font-futuraHeavy">
+                        Conclusions
+                      </p>
                     </div>
                     <div>
-                      <h3 className=" text-4xl text-left pt-8 font-futuraHeavy">
-                        Conclusions
-                      </h3>
-                    </div>
                     <p className="  mt-8  text-2xl">
                       From the script, it is clear that, while it employed
                       progressive role-playing based on real cases and actual
@@ -420,6 +419,9 @@ const Automobile = () => {
                       also helped consolidate the procedures to the point that
                       the training is still in use today.
                     </p>
+                    </div>
+                    </div>
+                    
                   </div>
                 </div>
               </div>
