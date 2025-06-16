@@ -86,6 +86,9 @@ import systemicvideos from "./projects/systemicvideos.mp4";
 import comma from "./projects/comma.mp4";
 import comma2 from "./projects/comma2.png";
 
+import gifford from "./projects/gifford.gif";
+import ford from "./projects/ford.webp";
+
 export {
   chart,
   sum,
@@ -163,6 +166,8 @@ export {
   bala01,
   bala02,
   comma2,
-  comma
+  comma,
+  gifford,
+  ford
 };
 

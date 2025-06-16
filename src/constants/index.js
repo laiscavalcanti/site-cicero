@@ -29,7 +29,8 @@ import {
   systemic,
   mino1,
   bala01,
-  comma2
+  comma2,
+  ford
 } from "../assets";
 
 export const navLinks = [
@@ -120,15 +121,25 @@ const technologies = [
 ];
 
 const experiences = [
-  {
+    {
     title: "Instructional Designer",
-    company_name: "Percepta",
+    company_name: "Mindbody",
     icon: clap,
     iconBg: "#333333",
-    date: "Nov 2023 → Current",
+    date: "Oct 2024 → Current",
     href_link: "https://school2you.com/",
     description:
-      "Crafted learning programs for automotive industry clients. Collaborated with experts to develop technical course for CRM. Partnered with Director of Curriculum to revise content.",
+      "Colaborated with experts to develop eLearning Paths for customers in the wellness industry and managed the company's Learning Center.",
+  },
+  {
+    title: "Instructional Designer",
+    company_name: "Ford LATAM",
+    icon: clap,
+    iconBg: "#333333",
+    date: "Oct 2023 → Nov 2024 ",
+    href_link: "https://school2you.com/",
+    description:
+      "Crafted technical content and elearning paths for inside areas of the company. Colaborated with experts to develop New Hires Onboarding Curriculum.",
   },
   {
     title: "Instructional Designer",
@@ -300,6 +311,29 @@ const projects = [
     image: comma2,
     repo: "/comma",
     demo: "/comma",
+  },
+      {
+    id: "project-7",
+    name: "LXD Automobile Co.",
+    description:
+      "Grammar and Literature Freelance Lessons",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: ford,
+    repo: "/automobile",
+    demo: "/automobile",
   },
 ];
 

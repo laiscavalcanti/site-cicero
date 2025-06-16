@@ -106,7 +106,7 @@ const Experience = () => {
               ease-in-out"
               onClick={() =>
                 window.open(
-                  '../RESUME-CICERO-NOGUEIRA.pdf', //paste the link to your resume here
+                  '../CiceroMarra-Intructional-Designer-2025.pdf', //paste the link to your resume here
                   '_blank'
                 )
               }

@@ -9,7 +9,8 @@ import {
   CanvaOnline,
   Minotaur,
   BaladePrata, 
-  Comma
+  Comma, 
+  Automobile
 } from "./pages";
 
 const App = () => {
@@ -24,6 +25,7 @@ const App = () => {
           <Route path="/experience" element={<Experience />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/comma" element={<Comma/>} />
+          <Route path="/automobile" element={<Automobile/>} />
           <Route
             path="/learning-experience-design"
             element={<LearningExperienceDesign />}

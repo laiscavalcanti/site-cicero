@@ -82,7 +82,7 @@ const Comma = () => {
                         These opportunities expanded after the 2020 pandemic,
                         when schools were forced to rethink the traditional
                         model of synchronous, on site learning and shift toward
-                        hybrid models. .
+                        hybrid models.
                       </p>
                       <p className="  mt-4  text-2xl">
                         As someone passionate about teaching grammar and
