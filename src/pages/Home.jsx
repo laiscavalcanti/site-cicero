@@ -15,12 +15,12 @@ const Home = () => {
         <Hero />
       </div>
 
+      <Projects />
+
       <div className="bg-about bg-cover bg-center bg-no-repeat">
         <About />
       </div>
-
-      <Projects />
-
+      
       <div
         className="bg-experience bg-cover bg-center bg-no-repeat 
         rounded-tl-[150px] rounded-br-[150px]"
