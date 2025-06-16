@@ -81,7 +81,10 @@ import bala01 from "./projects/bala01.jpg";
 import bala02 from "./projects/bala02.jpg";
 
 import videos from "./projects/video.mp4";
-import systemicvideos from "./projects/systemicvideos.mp4"
+import systemicvideos from "./projects/systemicvideos.mp4";
+
+import comma from "./projects/comma.mp4";
+import comma2 from "./projects/comma2.png";
 
 export {
   chart,
@@ -158,5 +161,8 @@ export {
   mino6,
   mino7,
   bala01,
-  bala02
+  bala02,
+  comma2,
+  comma
 };
+

@@ -28,7 +28,8 @@ import {
   projectb,
   systemic,
   mino1,
-  bala01
+  bala01,
+  comma2
 } from "../assets";
 
 export const navLinks = [
@@ -276,6 +277,29 @@ const projects = [
     image: mino1,
     repo: "/minotaur",
     demo: "/minotaur",
+  },
+    {
+    id: "project-6",
+    name: "Freelance Trainer",
+    description:
+      "Grammar and Literature Freelance Lessons",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: comma2,
+    repo: "/comma",
+    demo: "/comma",
   },
 ];
 

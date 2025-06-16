@@ -1,5 +1,4 @@
 import React from "react";
-import { motion } from "framer-motion";
 import { styles } from "../styles";
 import { projectb } from "../assets/index";
 import { Link } from "react-router-dom";
@@ -47,7 +46,7 @@ const CanvaOnline = () => {
                 <div className="max-w-7xl mx-auto text-left pb-12 md:pb-20 md:max-w-10xl">
                   <div className="w-full text-left flex flex-col justify-between items-start max-sm:flex-col max-md:flex-col max-md:items-start">
                     <h1 className="text-flashWhite text-5xl font-bold font-futuraHeavy">
-                      Canva Online Courses for “School2you”
+                      Canva Online Courses for “School2you
                     </h1>
                     <img
                       src={projectb}

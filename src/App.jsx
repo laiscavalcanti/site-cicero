@@ -8,7 +8,8 @@ import {
   SystemicBilingual,
   CanvaOnline,
   Minotaur,
-  BaladePrata
+  BaladePrata, 
+  Comma
 } from "./pages";
 
 const App = () => {
@@ -22,6 +23,7 @@ const App = () => {
           <Route path="/cases" element={<Cases />} />
           <Route path="/experience" element={<Experience />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/comma" element={<Comma/>} />
           <Route
             path="/learning-experience-design"
             element={<LearningExperienceDesign />}
