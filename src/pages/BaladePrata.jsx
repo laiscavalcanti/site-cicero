@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { styles } from "../styles";
 
 import { bala01, bala02 } from "../assets/index";
-import { Link, Routes, Route, Router } from "react-router-dom";
+import { Link} from "react-router-dom";
 
 const BaladePrata = () => {
   return (

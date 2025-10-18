@@ -89,7 +89,12 @@ import comma2 from "./projects/comma2.png";
 import gifford from "./projects/gifford.gif";
 import ford from "./projects/ford.webp";
 
+import video_agri from "./projects/video_agri.mp4";
+import cover_agri from "./projects/cover_agri.jpg";
+
 export {
+  video_agri,
+  cover_agri,
   chart,
   sum,
   persona,

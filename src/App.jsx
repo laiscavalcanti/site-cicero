@@ -10,7 +10,8 @@ import {
   Minotaur,
   BaladePrata, 
   Comma, 
-  Automobile
+  Automobile,
+  Agritech
 } from "./pages";
 
 const App = () => {
@@ -34,6 +35,7 @@ const App = () => {
           <Route path="/canva-online" element={<CanvaOnline />} />
           <Route path="/Minotaur" element={<Minotaur />} />
           <Route path="/bala-de-prata" element={<BaladePrata />} />
+          <Route path="/agritech" element={<Agritech />} />
         </Routes>
       </Router>
     </>

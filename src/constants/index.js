@@ -14,11 +14,8 @@ import {
   git,
   figma,
   docker,
-
-
   graphql,
   mockup,
-
   skill1,
   skill2,
   skill3,
@@ -30,7 +27,8 @@ import {
   mino1,
   bala01,
   comma2,
-  ford
+  ford,
+  cover_agri,
 } from "../assets";
 
 export const navLinks = [
@@ -121,7 +119,7 @@ const technologies = [
 ];
 
 const experiences = [
-    {
+  {
     title: "Instructional Designer",
     company_name: "Mindbody",
     icon: clap,
@@ -170,14 +168,15 @@ const experiences = [
     href_link: "https://ibl-idiomas.com.br/",
     description:
       "Selected and coached new instructors for language schools. Designed Curriculum and teaching assessments.",
-  }
+  },
 ];
 
 const projects = [
   {
     id: "project-1",
-    name: "Curriculum Design",
-    description: "Curriculum and Learning Experience Design for a UX course",
+    name: "AI & Rural Insurance",
+    description:
+      "An AI Learning Design Experience",
     tags: [
       {
         name: "react",
@@ -192,12 +191,56 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: mockup,
-    repo: "/learning-experience-design",
-    demo: "/learning-experience-design",
-    
+    image: cover_agri,
+    repo: "/agritech",
+    demo: "/agritech",
   },
   {
+    id: "project-2",
+    name: "LXD Automobile Co.",
+    description: "Grammar and Literature Freelance Lessons",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: ford,
+    repo: "/automobile",
+    demo: "/automobile",
+  },
+  {
+    id: "project-3",
+    name: "ARTICULATE STORYLINE",
+    description:
+      "The Quest of the Minotaur - An Interactive Mythological Adventure",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: mino1,
+    repo: "/minotaur",
+    demo: "/minotaur",
+  },
+    {
     id: "project-4",
     name: "Systemic Bilingual",
     description:
@@ -221,10 +264,9 @@ const projects = [
     demo: "/systemic-bilingual",
   },
   {
-    id: "project-3",
-    name: "Canva Online",
-    description:
-      "Online open education plataform “School2you” based in Argyle, Texas.",
+    id: "project-5",
+    name: "Curriculum Design",
+    description: "Curriculum and Learning Experience Design for a UX course",
     tags: [
       {
         name: "react",
@@ -239,12 +281,12 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: projectb,
-    repo: "/canva-online",
-    demo: "/canva-online",
+    image: mockup,
+    repo: "/learning-experience-design",
+    demo: "/learning-experience-design",
   },
-   {
-    id: "project-5",
+  {
+    id: "project-6",
     name: "Bala de Prata",
     description:
       "A novel about the challenges of schooling and personalized learning.",
@@ -266,11 +308,11 @@ const projects = [
     repo: "/bala-de-prata",
     demo: "/bala-de-prata",
   },
-  {
-    id: "project-2",
-    name: "ARTICULATE STORYLINE",
+    {
+    id: "project-7",
+    name: "Canva Online",
     description:
-      "The Quest of the Minotaur - An Interactive Mythological Adventure",
+      "Online open education plataform “School2you” based in Argyle, Texas.",
     tags: [
       {
         name: "react",
@@ -285,15 +327,14 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: mino1,
-    repo: "/minotaur",
-    demo: "/minotaur",
+    image: projectb,
+    repo: "/canva-online",
+    demo: "/canva-online",
   },
-    {
-    id: "project-6",
+  {
+    id: "project-8",
     name: "Freelance Trainer",
-    description:
-      "Grammar and Literature Freelance Lessons",
+    description: "Grammar and Literature Freelance Lessons",
     tags: [
       {
         name: "react",
@@ -312,32 +353,8 @@ const projects = [
     repo: "/comma",
     demo: "/comma",
   },
-      {
-    id: "project-7",
-    name: "LXD Automobile Co.",
-    description:
-      "Grammar and Literature Freelance Lessons",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: ford,
-    repo: "/automobile",
-    demo: "/automobile",
-  },
+  
 ];
-
-
 
 export const contactsx = [
   {

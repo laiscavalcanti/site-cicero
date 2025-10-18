@@ -1,7 +1,5 @@
 import React from "react";
-import { motion } from "framer-motion";
 import { styles } from "../styles";
-import { projectb } from "../assets/index";
 import { Link } from "react-router-dom";
 
 import comma from "../assets/projects/comma.mp4";

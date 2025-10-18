@@ -2,17 +2,6 @@ import React from "react";
 import { motion } from "framer-motion";
 import { styles } from "../styles";
 import {
-  mockup,
-  meet,
-  persona,
-  sum,
-  chart,
-  img1,
-  img4,
-  img3,
-  img2,
-  img5,
-  img6,
   gifford,
 } from "../assets/index";
 import { Link } from "react-router-dom";
