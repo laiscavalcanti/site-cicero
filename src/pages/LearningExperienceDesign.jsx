@@ -35,7 +35,7 @@ const LearningExperienceDesign = () => {
             Home
           </Link>
           <Link
-            to="/systemic-bilingual"
+            to="/bala-de-prata"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
               window.scrollTo(0, 0);

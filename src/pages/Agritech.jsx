@@ -23,13 +23,13 @@ const Agritech = () => {
             Home
           </Link>
           <Link
-            to="/bala-de-prata"
+            to="/automobile"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
               window.scrollTo(0, 0);
             }}
           >
-            See Previous Project
+            See Next Project
           </Link>
         </div>
       </nav>

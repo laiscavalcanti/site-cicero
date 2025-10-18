@@ -25,7 +25,7 @@ const SystemicBilingual = () => {
           </Link>
 
           <Link
-            to="/canva-online"
+            to="/learning-experience-design"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
               window.scrollTo(0, 0);

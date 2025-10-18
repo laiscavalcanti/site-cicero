@@ -23,13 +23,13 @@ const BaladePrata = () => {
             Home
           </Link>
           <Link
-            to="/minotaur"
+            to="/canva-online"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
               window.scrollTo(0, 0);
             }}
           >
-            See Previous Project
+            See Next Project
           </Link>
         </div>
       </nav>

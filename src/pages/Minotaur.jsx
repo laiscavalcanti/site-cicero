@@ -32,7 +32,7 @@ const Minotaur = () => {
           </Link>
 
           <Link
-            to="/learning-experience-design"
+            to="/systemic-bilingual"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
               window.scrollTo(0, 0);
