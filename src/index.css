@@ -86,6 +86,10 @@
   transition: 0.5s;
 }
 
+a {
+  cursor: pointer;
+}
+
 .nav-links:hover::after {
   width: 70%;
 }

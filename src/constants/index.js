@@ -198,7 +198,7 @@ const projects = [
   {
     id: "project-2",
     name: "LXD Automobile Co.",
-    description: "Grammar and Literature Freelance Lessons",
+    description: "Soft Skills for CX Support",
     tags: [
       {
         name: "react",
@@ -330,28 +330,6 @@ const projects = [
     image: projectb,
     repo: "/canva-online",
     demo: "/canva-online",
-  },
-  {
-    id: "project-8",
-    name: "Freelance Trainer",
-    description: "Grammar and Literature Freelance Lessons",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: comma2,
-    repo: "/comma",
-    demo: "/comma",
   },
   
 ];

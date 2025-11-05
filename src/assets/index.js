@@ -91,8 +91,14 @@ import ford from "./projects/ford.webp";
 
 import video_agri from "./projects/video_agri.mp4";
 import cover_agri from "./projects/cover_agri.jpg";
+import agro01 from "./projects/agro01.png";
+import agro02 from "./projects/agro02.png";
+import agri03 from "./projects/agri03.png";
 
 export {
+  agro01,
+  agro02,
+  agri03,
   video_agri,
   cover_agri,
   chart,

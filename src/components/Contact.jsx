@@ -1,10 +1,7 @@
-import { useState, useRef } from "react";
 import { motion } from "framer-motion";
-import emailjs from "@emailjs/browser";
 import { styles } from "../styles";
 import { SectionWrapper } from "../hoc";
 import { slideIn } from "../utils/motion";
-import { send, sendHover } from "../assets";
 
 const Contact = ({ contact }) => {
   return (
@@ -17,7 +14,11 @@ const Contact = ({ contact }) => {
         className="flex-[0.75] bg-jet p-8 rounded-2xl"
       >
         <p className={styles.sectionSubText}>Get in touch</p>
-        <h2 className={` ${styles.heroHeadText} font-futuraHeavy text-platinum hover:text-red `}>LET'S WORK TOGETHER</h2>
+        <h2
+          className={` ${styles.heroHeadText} font-futuraHeavy text-platinum hover:text-red `}
+        >
+          LET'S WORK TOGETHER
+        </h2>
         <div
           className="flex-row flex-col-reverse 
       flex gap-10 overflow-hidden"
@@ -39,10 +40,18 @@ const Contact = ({ contact }) => {
                 >
                   Notion
                 </a>
-                <a href="mailto:cicero.n.marra@gmail.com" target="_blank" className="hover:text-red max-sm:mb-4">
+                <a
+                  href="mailto:cicero.n.marra@gmail.com"
+                  target="_blank"
+                  className="hover:text-red max-sm:mb-4"
+                >
                   Email
                 </a>
-                <a href="https://wa.me/5582999465230" target="_blank" className="hover:text-red max-sm:mb-4">
+                <a
+                  href="https://wa.me/5582999465230"
+                  target="_blank"
+                  className="hover:text-red max-sm:mb-4"
+                >
                   Whatsapp
                 </a>
               </li>

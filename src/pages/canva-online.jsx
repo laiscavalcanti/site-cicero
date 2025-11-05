@@ -23,7 +23,7 @@ const CanvaOnline = () => {
             Home
           </Link>
           <Link
-            to="/comma"
+            to="/agritech"
             className="flex items-center gap-2 font-bold underline"
             onClick={() => {
               window.scrollTo(0, 0);
