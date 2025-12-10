@@ -95,10 +95,20 @@ import agro01 from "./projects/agro01.png";
 import agro02 from "./projects/agro02.png";
 import agri03 from "./projects/agri03.png";
 
+import micro01 from "./projects/micro01.png";
+import micro02 from "./projects/micro02.png";
+import micro03 from "./projects/micro03.gif";
+import micro04 from "./projects/micro04.png";
+
+
 export {
   agro01,
   agro02,
   agri03,
+  micro01,
+  micro02,
+  micro03,
+  micro04,
   video_agri,
   cover_agri,
   chart,

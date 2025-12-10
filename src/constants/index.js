@@ -29,6 +29,7 @@ import {
   comma2,
   ford,
   cover_agri,
+  micro01,
 } from "../assets";
 
 export const navLinks = [
@@ -175,8 +176,7 @@ const projects = [
   {
     id: "project-1",
     name: "AI & Rural Insurance",
-    description:
-      "An AI Learning Design Experience",
+    description: "An AI Learning Design Experience",
     tags: [
       {
         name: "react",
@@ -195,8 +195,31 @@ const projects = [
     repo: "/agritech",
     demo: "/agritech",
   },
-  {
+   {
     id: "project-2",
+    name: "Microlearning",
+    description:
+      "Online open education plataform “School2you” based in Argyle, Texas.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: micro01,
+    repo: "/microlearning",
+    demo: "/microlearning",
+  },
+  {
+    id: "project-3",
     name: "LXD Automobile Co.",
     description: "Soft Skills for CX Support",
     tags: [
@@ -218,7 +241,7 @@ const projects = [
     demo: "/automobile",
   },
   {
-    id: "project-3",
+    id: "project-4",
     name: "ARTICULATE STORYLINE",
     description:
       "The Quest of the Minotaur - An Interactive Mythological Adventure",
@@ -240,11 +263,11 @@ const projects = [
     repo: "/minotaur",
     demo: "/minotaur",
   },
-    {
-    id: "project-4",
+  {
+    id: "project-5",
     name: "Systemic Bilingual",
     description:
-      "I have been working as a Instructional Designer and Content Reviewer for one of Brazil's most recognized bilingual teaching franchises",
+      "Instructional Design for Brazil's biggest bilingual teaching franchises",
     tags: [
       {
         name: "react",
@@ -264,7 +287,7 @@ const projects = [
     demo: "/systemic-bilingual",
   },
   {
-    id: "project-5",
+    id: "project-6",
     name: "Curriculum Design",
     description: "Curriculum and Learning Experience Design for a UX course",
     tags: [
@@ -286,7 +309,7 @@ const projects = [
     demo: "/learning-experience-design",
   },
   {
-    id: "project-6",
+    id: "project-7",
     name: "Bala de Prata",
     description:
       "A novel about the challenges of schooling and personalized learning.",
@@ -308,8 +331,8 @@ const projects = [
     repo: "/bala-de-prata",
     demo: "/bala-de-prata",
   },
-    {
-    id: "project-7",
+  {
+    id: "project-8",
     name: "Canva Online",
     description:
       "Online open education plataform “School2you” based in Argyle, Texas.",
@@ -331,7 +354,8 @@ const projects = [
     repo: "/canva-online",
     demo: "/canva-online",
   },
-  
+   
+ 
 ];
 
 export const contactsx = [

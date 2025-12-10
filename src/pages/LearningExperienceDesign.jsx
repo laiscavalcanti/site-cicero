@@ -343,17 +343,7 @@ const LearningExperienceDesign = () => {
                             a flagship project description in their Behance
                             portfolio.
                           </p>
-                         {/*  <p className="  mt-8   text-2xl">
-                            Among the numerous portfolio platforms available
-                            (such as Wix, Squarespace, GoDaddy, Webflow, and
-                            others), Behance was selected for compelling
-                            reasons. Firstly, it stands out as the most popular
-                            platform in the market. Moreover, its user-friendly
-                            interface and intuitive design make it easy to
-                            navigate, making the learning curve relatively low
-                            for users. Lastly, Behance provides an extensive
-                            range of features without any cost.
-                          </p> */}
+                      
                           <br></br>
                           <h4 className=" text-3xl text-left font-futuraHeavy ">
                             To fulfill the assignment, students are required to:
@@ -379,9 +369,9 @@ const LearningExperienceDesign = () => {
                           <div>
                             <ul className=" list-disc ml-[3rem] mt-4">
                               <li>
-                                Students' ability to apply UX design principles,
+                                Students' ability to apply UX design principles
                               </li>
-                              <li>Conduct user research,</li>
+                              <li>Conduct user research</li>
                               <li>Create intuitive user interfaces</li>
                               <li>
                                 Effectively communicate their design solutions.

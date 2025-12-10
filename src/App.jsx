@@ -11,7 +11,8 @@ import {
   BaladePrata, 
   Comma, 
   Automobile,
-  Agritech
+  Agritech,
+  Microlearning
 } from "./pages";
 
 const App = () => {
@@ -36,6 +37,7 @@ const App = () => {
           <Route path="/Minotaur" element={<Minotaur />} />
           <Route path="/bala-de-prata" element={<BaladePrata />} />
           <Route path="/agritech" element={<Agritech />} />
+          <Route path="/microlearning" element={<Microlearning />} />
         </Routes>
       </Router>
     </>

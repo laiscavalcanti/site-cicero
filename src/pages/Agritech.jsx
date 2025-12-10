@@ -35,7 +35,7 @@ const Agritech = () => {
               Home
             </Link>
             <Link
-              to="/automobile"
+              to="/microlearning"
               className="flex items-center gap-2 font-bold underline"
               onClick={() => {
                 window.scrollTo(0, 0);
