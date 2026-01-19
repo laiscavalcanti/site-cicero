@@ -199,7 +199,7 @@ const projects = [
     id: "project-2",
     name: "Microlearning",
     description:
-      "Online open education plataform “School2you” based in Argyle, Texas.",
+      "A cross functional learning Experience",
     tags: [
       {
         name: "react",
