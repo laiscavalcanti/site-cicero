@@ -51,7 +51,6 @@ import microverse from "./company/microverse.png";
 import komikult from "./projects/komikult.png";
 import mockup from "./projects/mockup.webp";
 import meet from "./projects/meet.png";
-import sum from "./projects/sum.jpg";
 import persona from "./projects/persona.png";
 import chart from "./projects/chart.png";
 import leaderboard from "./projects/leaderboard.png";
@@ -62,12 +61,6 @@ import space from "./projects/space-hub.png";
 import systemic from "./projects/systemic.webp";
 import projectb from "./projects/projectb.webp";
 
-import img1 from "./projects/01.png";
-import img2 from "./projects/02.png";
-import img3 from "./projects/03.png";
-import img4 from "./projects/04.png";
-import img5 from "./projects/05.png";
-import img6 from "./projects/05.png";
 
 import mino1 from "./projects/home-mino.png";
 import mino2 from "./projects/Storyboard_minotaur.jpg";
@@ -91,10 +84,8 @@ import video_agri from "./projects/video_agri.mp4";
 import cover_agri from "./projects/cover_agri.webp";
 import agro01 from "./projects/agro01.png";
 import agro02 from "./projects/agro02.png";
-import agri03 from "./projects/agri03.png";
 
 import micro01 from "./projects/micro01.png";
-import micro02 from "./projects/micro02.png";
 import micro03 from "./projects/micro03.webp";
 import micro04 from "./projects/micro04.png";
 
@@ -102,15 +93,12 @@ import micro04 from "./projects/micro04.png";
 export {
   agro01,
   agro02,
-  agri03,
   micro01,
-  micro02,
   micro03,
   micro04,
   video_agri,
   cover_agri,
   chart,
-  sum,
   persona,
   meet,
   mockup,
@@ -169,12 +157,6 @@ export {
   videos,
   projectb,
   systemicvideos,
-  img1,
-  img2,
-  img3,
-  img4,
-  img5,
-  img6,
   mino1,
   mino2,
   mino3,

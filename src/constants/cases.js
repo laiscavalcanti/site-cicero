@@ -1,6 +1,5 @@
 import agriCover from "../assets/projects/cover_agri.webp";
 import agriMap from "../assets/projects/agro01.png";
-import agriPlan from "../assets/projects/agri03.png";
 import agriFigma from "../assets/projects/agro02.png";
 import maryCover from "../assets/projects/maryville-cover.jpg";
 import maryCard from "../assets/projects/maryville-card.jpg";
@@ -9,7 +8,6 @@ import maryComponents from "../assets/projects/maryville-components.jpg";
 import maryPublishing from "../assets/projects/maryville-publishing.jpg";
 import farmersCard from "../assets/projects/micro01.png";
 import farmersCover from "../assets/projects/micro03.webp";
-import farmersPlan from "../assets/projects/micro02.png";
 import farmersTeams from "../assets/projects/micro04.png";
 import fordCard from "../assets/projects/ford.webp";
 import fordCover from "../assets/projects/gifford.webp";
@@ -21,9 +19,6 @@ import minoStoryline from "../assets/projects/storyline.jpg";
 import uxCover from "../assets/projects/mockup.webp";
 import uxPersona from "../assets/projects/persona.png";
 import uxPriorities from "../assets/projects/chart.png";
-import uxOutcomes from "../assets/projects/sum.jpg";
-import uxPlan from "../assets/projects/01.png";
-import uxModule from "../assets/projects/02.png";
 import systemicCover from "../assets/projects/systemic.webp";
 import systemicVideo from "../assets/projects/systemicvideos.mp4";
 import schoolCover from "../assets/projects/projectb.webp";
@@ -58,14 +53,24 @@ export const cases = [
       },
       {
         heading: "What I did",
-        text: ["I studied the client’s material and the Ministry of Agriculture’s official documents, then mapped the whole process before meeting the subject matter expert."],
+        text: ["I studied the client’s material and the Ministry of Agriculture’s documents, then mapped the whole process before meeting the subject matter expert."],
         images: [[agriMap, "Process map of the rural insurance subsidy program"]],
       },
       {
-        text: ["From the map I wrote the learning objectives, assessments and minimum passing grade."],
-        images: [[agriPlan, "Curriculum plan with goals, tools, evaluation and minimum grade"]],
+        heading: "Curriculum plan",
+        text: ["From the map I wrote the learning goals and the assessment. By the end, new hires can:"],
+        list: [
+          ["Define", "What the subsidy program is and why it matters to farmers and the insurer."],
+          ["Identify", "Missing or incomplete requirements that make a claim ineligible."],
+          ["Describe", "Steps and deadlines for each claim and inspection result, and what follows a denial."],
+          ["Recognize", "Why the government committee (CGSR) accepts or denies a claim’s documents."],
+        ],
       },
       {
+        text: ["Learners answer multiple-choice questions on real-life scenarios. They need 70% to pass and earn 10 AgroPoints per goal."],
+      },
+      {
+        heading: "Storyboard and build",
         text: ["I prototyped the storyboard in Figma and built the course in Storyline, with AI-generated video and narration."],
         images: [[agriFigma, "Course storyboard in Figma"]],
       },
@@ -134,11 +139,15 @@ export const cases = [
       },
       {
         heading: "What I did",
-        text: ["I scripted and animated a video on the “T-diagram”: depth of expertise on one line, breadth of skills on the other. The narrator is inspired by Professor Burke, the character from Farmers’ ads."],
-        images: [[farmersPlan, "Plan with learning outcome, strategy, tools and metrics"]],
+        text: ["I scripted and animated a video on the “T-diagram”: depth of expertise on one line, breadth of skills on the other. The narrator is inspired by Professor Burke, from Farmers’ ads."],
+        list: [
+          ["Learning outcome", "Use the T-diagram to spot strengths and growth areas in cross-functional work."],
+          ["Where it lives", "A Microsoft Teams channel, plus the microlearning section of the LMS."],
+          ["How it is measured", "Polls, comments and reactions in Teams, and LMS analytics."],
+        ],
       },
       {
-        text: ["I launched it in a Microsoft Teams channel instead of the LMS or email, so people could react and discuss. A T-diagram PDF let them map their own skills."],
+        text: ["I launched it in Teams first, so people could react and discuss. A T-diagram PDF let them map their own skills."],
         images: [[farmersTeams, "Launch post in the Teams channel"]],
       },
       {
@@ -246,17 +255,27 @@ export const cases = [
       },
       {
         heading: "What I did",
-        text: ["Using Backward Design, I separated what learners must master from what is only good to know. Then I wrote one outcome statement and five measurable course outcomes."],
-        images: [
-          [uxPriorities, "Content priorities, from worth knowing to enduring understanding"],
-          [uxOutcomes, "Learning outcome statement and five course outcomes"],
+        text: ["Using Backward Design, I separated what learners must master from what is only good to know."],
+        images: [[uxPriorities, "Content priorities, from worth knowing to enduring understanding"]],
+      },
+      {
+        heading: "Course outcomes",
+        text: ["The course is called “From Concept to Showcase: Building Your First UX Design Project”. By the end, learners can:"],
+        list: [
+          ["Document", "Present their process, results and lessons in a portfolio."],
+          ["Apply", "Use the core principles of UX design."],
+          ["Evaluate", "Judge the user experience of digital products and find opportunities."],
+          ["Connect", "Link user experience to other business areas."],
+          ["Test", "Generate ideas and test them."],
         ],
       },
       {
-        text: ["Each video, reading, quiz and activity is mapped to an outcome."],
-        images: [
-          [uxPlan, "Course plan with outcomes, persona and assessment"],
-          [uxModule, "Outline of module 1"],
+        heading: "Inside module 1",
+        text: ["“Unveiling UX Design Fundamentals” is one of three modules. Each video, reading, quiz and activity is mapped to an outcome."],
+        list: [
+          ["Learn the basics", "Short videos, readings and quizzes on UX areas and roles, and on clients versus users."],
+          ["Work on a case", "Market research and a CSD Matrix for Blossom & Vine, a plant shop that wants to sell more."],
+          ["Share and review", "Learners post their research and matrix in the forum, get feedback and take a final quiz."],
         ],
       },
       {
