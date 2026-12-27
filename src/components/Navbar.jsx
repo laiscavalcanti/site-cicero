@@ -38,7 +38,7 @@ const Navbar = () => {
                 uppercase tracking-[3px] cursor-pointer nav-links`}
               onClick={() => setActive(nav.title)}
             >
-              <a href={`#${nav.id}`}>{nav.title}</a>
+              <Link to={`/#${nav.id}`}>{nav.title}</Link>
             </li>
           ))}
         </ul>
@@ -62,22 +62,21 @@ const Navbar = () => {
               </div>
               <ul
                 className="list-none flex flex-col -gap-[1rem] 
-                items-start justify-end mt-[10rem] -ml-[35px]"
+                items-start justify-end mt-[10rem]"
               >
                 {navLinks.map((nav) => (
                   <li
-                    id={nav.id}
                     key={nav.id}
                     className={`${
                       active === nav.title ? "text-french" : "text-flashWhite"
-                    } text-[88px] sm:text-[20px] font-bold font-futuraHeavy 
+                    } text-[56px] font-bold font-futuraHeavy 
                       uppercase tracking-[1px] cursor-pointer`}
                     onClick={() => {
                       setToggle(!toggle);
                       setActive(nav.title);
                     }}
                   >
-                     <a href={`#${nav.id}`}>{nav.title}</a>
+                     <Link to={`/#${nav.id}`}>{nav.title}</Link>
                   </li>
                 ))}
               </ul>

@@ -7,14 +7,14 @@ import { cicero, cicero2, worldmap, bwmap } from "../assets";
 const Hero = () => {
   return (
     <>
-      <div className="absolute top-0 left-0 z-0 h-[100vh] w-screen">
+      <div className="absolute top-0 left-0 z-0 h-[100vh] w-full">
         <img
           src={bwmap}
           alt="world map"
           className="w-full h-full sm:block hidden object-cover"
         />
       </div>
-      <div className="absolute top-0 left-0 z-0 h-[100vh] w-screen">
+      <div className="absolute top-0 left-0 z-0 h-[80vh] w-full overflow-hidden sm:hidden">
         <img
           src={worldmap}
           alt="world map"
@@ -51,12 +51,10 @@ const Hero = () => {
               </h1>
             </div>
             <p
-              className={`${styles.heroSubText} mt-2 text-eerieBlack font-futura w-[500px] mt-[60px] max-sm:w-[170px]  max-sm:mt-[5px]`}
+              className={`${styles.heroSubText} mt-2 text-eerieBlack font-futura w-[500px] mt-[60px] max-sm:w-[190px]  max-sm:mt-[5px]`}
             >
-              As an Instructional Designer,
-              <br className="sm:block hidden" /> I love simplifying complex
-              information and fostering positive impacts on people's lives
-              through education.
+              Senior Instructional Designer. I turn complex, technical content
+              into learning people finish and use.
             </p>
           </div>
           <div
@@ -95,9 +93,8 @@ const Hero = () => {
         {/* Your image comes here. Feel free to remove image if you don't plan to have one.*/}
         <div>
           <img
-            className="absolute bottom-0 ml-[25vw] max-sm:ml-[-20vw] max-w-screen max-sm:max-w-[700px]
-            lg:ml-[55vw] md:ml-[40vw] xmd:ml-[60vw] 2xl:ml-[34vw] 
-            sm:h-[90vh] md:h-[70vh] xl:h-[80vh]"
+            className="absolute bottom-0 max-sm:ml-[-20vw] max-sm:max-w-[700px]
+            sm:right-0 sm:translate-x-[28%] sm:max-w-none sm:h-[min(80vh,50vw)]"
             src={cicero}
             alt="cicero"
           />

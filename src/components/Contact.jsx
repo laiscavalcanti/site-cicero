@@ -19,6 +19,10 @@ const Contact = ({ contact }) => {
         >
           LET'S WORK TOGETHER
         </h2>
+        <p className="mt-6 font-futura text-[22px] max-w-xl">
+          Tell me your topic, your audience and what people should be able to do
+          after the training.
+        </p>
         <div
           className="flex-row flex-col-reverse 
       flex gap-10 overflow-hidden"
@@ -27,8 +31,9 @@ const Contact = ({ contact }) => {
             <ul>
               <li className="flex flex-row justify-between max-sm:flex-col font-bold font-3xl  ">
                 <a
-                  href="https://www.linkedin.com/in/cicero-marra-1018466b/"
+                  href="https://www.linkedin.com/in/ciceromarra/"
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="hover:text-red max-sm:mb-4"
                 >
                   Linkedin
@@ -36,6 +41,7 @@ const Contact = ({ contact }) => {
                 <a
                   href="https://suave-fragrance-0b7.notion.site/Hey-there-I-m-Cicero-1928913aaa1341d597bcc63f5b76b94c"
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="hover:text-red max-sm:mb-4"
                 >
                   Notion
@@ -43,6 +49,7 @@ const Contact = ({ contact }) => {
                 <a
                   href="mailto:cicero.n.marra@gmail.com"
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="hover:text-red max-sm:mb-4"
                 >
                   Email
@@ -50,6 +57,7 @@ const Contact = ({ contact }) => {
                 <a
                   href="https://wa.me/5582999465230"
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="hover:text-red max-sm:mb-4"
                 >
                   Whatsapp

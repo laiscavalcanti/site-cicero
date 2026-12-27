@@ -5,7 +5,7 @@ import { services } from "../constants";
 import { fadeIn, textVariant } from "../utils/motion";
 import { SectionWrapper } from "../hoc";
 
-const ServiceCard = ({ index, title, icon }) => {
+const ServiceCard = ({ index, title, detail, icon }) => {
   return (
     <motion.div
       variants={fadeIn("right", "spring", 0.5 * index, 0.75)}
@@ -17,10 +17,11 @@ const ServiceCard = ({ index, title, icon }) => {
           scale: 1,
           speed: 450,
         }}
-        className="bg-jetLight rounded-[20px] py-5 px-12 min-h-[280px] flex justify-evenly items-center flex-col"
+        className="bg-jetLight rounded-[20px] py-5 px-6 min-h-[280px] flex justify-evenly items-center flex-col"
       >
         <img src={icon} alt={title} className="w-16 h-16 object-contain" />
         <h3 className=" text-[22px] font-bold text-center">{title}</h3>
+        <p className="text-center font-futura text-timberWolf">{detail}</p>
       </div>
     </motion.div>
   );
@@ -36,12 +37,12 @@ const About = () => {
 
       <motion.p
         variants={fadeIn("", "", 0.1, 1)}
-        className="mt-4 text-taupe font-futura text-[28px] max-w-3xl leading-[32px]"
+        className="mt-4 text-onyx font-futura text-[28px] max-w-3xl leading-[32px]"
       >
-        I am an enthusiast of all forms of communication, including written,
-        verbal, and visual. With my skills in visual design,
-        project management, and teaching, I aim to translate your needs into
-        unforgettable learning experiences.
+        For 7+ years I’ve designed onboarding, technical training and eLearning
+        for wellness, automotive, higher education, finance and public-sector
+        teams. I work remotely from São Paulo in English, Portuguese and
+        Spanish.
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-10">
