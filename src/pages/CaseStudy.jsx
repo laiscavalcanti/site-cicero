@@ -1,11 +1,27 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
+import { Navbar } from "../components";
 import { styles } from "../styles";
 import { cases } from "../constants/cases";
 
-const NavLink = ({ to, children }) => (
-  <Link to={to} className="font-bold underline">
-    {children}
+const NextProject = ({ path, name, description, card }) => (
+  <Link
+    to={path}
+    className="group relative block mt-24 rounded-[24px] overflow-hidden card-shadow"
+  >
+    <img
+      src={card}
+      alt=""
+      className="absolute w-full h-full object-cover transition duration-500 group-hover:scale-105"
+    />
+    <div className="absolute inset-0 bg-jetLight opacity-[0.8]" />
+    <div className="relative p-10 max-sm:p-7">
+      <p className={styles.sectionSubTextLight}>Next project</p>
+      <h2 className="mt-2 text-4xl max-sm:text-3xl font-futuraHeavy uppercase text-timberWolf">
+        {name}
+      </h2>
+      <p className="mt-2">{description}</p>
+    </div>
   </Link>
 );
 
@@ -64,14 +80,7 @@ const CaseStudy = ({ study }) => {
 
   return (
     <>
-      <nav
-        className={`${styles.paddingX} font-futura w-full flex items-center py-7 fixed top-0 z-20 bg-red sm:opacity-[0.97]`}
-      >
-        <div className="w-full flex justify-between items-center max-w-7xl mx-auto">
-          <NavLink to="/">Home</NavLink>
-          <NavLink to={next.path}>See Next Project</NavLink>
-        </div>
-      </nav>
+      <Navbar />
 
       <main className="max-w-5xl mx-auto px-6 pt-36 pb-24 font-futura text-2xl max-sm:text-xl text-flashWhite">
         <h1 className="text-5xl max-sm:text-4xl font-futuraHeavy">{title}</h1>
@@ -114,6 +123,8 @@ const CaseStudy = ({ study }) => {
             {link[0]}
           </a>
         )}
+
+        <NextProject {...next} />
       </main>
     </>
   );

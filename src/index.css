@@ -110,6 +110,35 @@ a {
   letter-spacing: -2px;
 }
 
+/* Company logos: the row holds three equal copies and moves by one of them. */
+.logo-track {
+  animation: logo-scroll 45s linear infinite;
+}
+
+.logo-band:hover .logo-track {
+  animation-play-state: paused;
+}
+
+@keyframes logo-scroll {
+  to {
+    transform: translateX(-33.3333%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-band {
+    overflow-x: auto;
+  }
+
+  .logo-track {
+    animation: none;
+  }
+
+  .logo-track > [aria-hidden='true'] {
+    display: none;
+  }
+}
+
 .hero-heading {
   font-family: 'Futura', sans-serif;
   text-transform: uppercase;

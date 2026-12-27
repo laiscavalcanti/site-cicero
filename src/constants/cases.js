@@ -28,12 +28,10 @@ import systemicCover from "../assets/projects/systemic.webp";
 import systemicVideo from "../assets/projects/systemicvideos.mp4";
 import schoolCover from "../assets/projects/projectb.webp";
 import schoolVideo from "../assets/projects/video.mp4";
-import balaCover from "../assets/projects/bala01.jpg";
-import balaEvent from "../assets/projects/bala02.jpg";
 import commaVideo from "../assets/projects/comma.mp4";
 
 // Each case study is content only; pages/CaseStudy.jsx draws the page.
-// The order here is the order of the project cards and of "See Next Project".
+// The order here is the order of the project cards and of "Next project".
 // `name`, `description` and `card` are for the home page card.
 export const cases = [
   {
@@ -309,33 +307,6 @@ export const cases = [
         heading: "What I did",
         text: ["I built the courses, designed the visuals and revised content with the Director of Curriculum."],
         video: schoolVideo,
-      },
-    ],
-  },
-  {
-    path: "/bala-de-prata",
-    name: "Bala de Prata",
-    description: "My first novel, about growing up in school.",
-    card: balaCover,
-    title: "Bala de Prata, a Novel about Schooling",
-    summary:
-      "My first novel (“Silver Bullet”, 2025) follows a ninth grader learning to handle new responsibilities.",
-    results: ["Around 300 copies sold in two months"],
-    cover: balaCover,
-    coverAlt: "The book Bala de Prata",
-    sections: [
-      {
-        heading: "Why a novel",
-        text: ["After years as a teacher, manager and instructional designer, I wanted to write about education for students and families, not only for educators."],
-      },
-      {
-        heading: "What it explores",
-        list: [
-          ["Personalized learning", "How can crowded public schools reach very different students?"],
-          ["Curriculum pressure", "What do teachers leave out when the official curriculum doesn’t fit the year?"],
-          ["Family involvement", "How does life at home shape learning?"],
-        ],
-        images: [[balaEvent, "Audience at a Bala de Prata book event"]],
       },
     ],
   },

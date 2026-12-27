@@ -107,7 +107,7 @@ const Projects = () => {
           variants={fadeIn("", "", 0.1, 1)}
           className="mt-4 font-futura text-[28px] max-w-3xl leading-[32px]"
         >
-          Results from client work, plus two personal projects. Pick a card to
+          Results from client work, plus one personal project. Pick a card to
           read the case study.
         </motion.p>
       </div>
