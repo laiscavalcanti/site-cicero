@@ -3,7 +3,6 @@ import { motion } from "framer-motion";
 import { SectionWrapper } from "../hoc";
 import { useNavigate } from "react-router-dom";
 import { styles } from "../styles";
-import { github, pineapple, pineappleHover } from "../assets";
 import { projects } from "../constants";
 import { fadeIn, textVariant, staggerContainer } from "../utils/motion";
 
@@ -12,7 +11,6 @@ const ProjectCard = ({
   name,
   description,
   image,
-  repo,
   demo,
   index,
   active,
@@ -22,11 +20,6 @@ const ProjectCard = ({
 
   const handleButtonClick = () => {
     navigate(demo);
-    window.scroll({
-      top: 0,
-      left: 0,
-      behavior: "smooth",
-    });
   };
 
   return (
@@ -34,13 +27,13 @@ const ProjectCard = ({
       variants={fadeIn("right", "spring", index * 0.5, 0.75)}
       className={`relative ${
         active === id ? "lg:flex-[3.5] flex-[10]" : "lg:flex-[0.5] flex-[2]"
-      } flex items-center justify-center min-w-[170px] 
+      } flex items-center justify-center min-w-[170px] lg:min-w-[64px] 
       h-[420px] cursor-pointer card-shadow`}
       onClick={() => handleClick(id)}
     >
       <div
         className="absolute top-0 left-0 z-10 bg-jetLight 
-      h-full w-full opacity-[0.5] rounded-[24px]"
+      h-full w-full opacity-[0.65] rounded-[24px]"
       ></div>
 
       <img
@@ -50,21 +43,20 @@ const ProjectCard = ({
       />
 
       {active !== id ? (
-        <div className="flex items-center justify-start pr-[4.5rem]">
-          <h3
+        <h3
             className="font-extrabold font-beckman uppercase w-[200px] h-[30px] 
         whitespace-nowrap sm:text-[27px] text-[18px] text-timberWolf tracking-[1px]
-        absolute z-0 lg:bottom-[7rem] lg:rotate-[-90deg] lg:origin-[0,0]
-        leading-none z-20"
+        absolute left-6 top-1/2 -translate-y-1/2 lg:top-auto lg:translate-y-0
+        lg:left-1/2 lg:-translate-x-1/2 lg:bottom-[7rem] lg:rotate-[-90deg]
+        flex items-center leading-none z-20"
           >
             {name}
           </h3>
-        </div>
       ) : (
         <>
           <div
             className="absolute bottom-0 p-8 justify-start w-full 
-            flex-col bg-[rgba(122,122,122,0.5)] rounded-b-[24px] z-20"
+            flex-col bg-[rgba(41,41,41,0.75)] rounded-b-[24px] z-20"
           >
             <h2
               className="font-bold sm:text-[32px] text-[24px] 
@@ -90,16 +82,6 @@ const ProjectCard = ({
               hover:text-eerieBlack transition duration-[0.2s] 
               ease-in-out"
               onClick={handleButtonClick}
-              onMouseOver={() => {
-                document
-                  .querySelector(".btn-icon")
-                  .setAttribute("src", pineappleHover);
-              }}
-              onMouseOut={() => {
-                document
-                  .querySelector(".btn-icon")
-                  .setAttribute("src", pineapple);
-              }}
             >
               SHOW CASE
             </button>
@@ -125,8 +107,8 @@ const Projects = () => {
           variants={fadeIn("", "", 0.1, 1)}
           className="mt-4 font-futura text-[28px] max-w-3xl leading-[32px]"
         >
-          Here are some practical examples of my work, including brief
-          descriptions and links to code repositories and live demos.
+          Results from client work, plus two personal projects. Pick a card to
+          read the case study.
         </motion.p>
       </div>
 
@@ -137,7 +119,7 @@ const Projects = () => {
         viewport={{ once: false, amount: 0.25 }}
         className={`${styles.innerWidth} mx-auto flex flex-col`}
       >
-        <div className="mt-[50px] flex lg:flex-row flex-col min-h-[70vh] gap-5">
+        <div className="mt-[50px] flex lg:flex-row flex-col min-h-[70vh] gap-5 lg:gap-3">
           {projects.map((project, index) => (
             <ProjectCard
               key={project.id}

@@ -43,10 +43,15 @@ const ExperienceCard = ({ experience }) => (
         {experience.title}
       </h3>
       <p
-        className="text-taupe text-[22px] font-futuraBold font-futuraMed tracking-[1px]"
+        className="text-dim text-[22px] font-futuraBold font-futuraMed tracking-[1px]"
         style={{ margin: 0 }}>
-       <a href={experience.href_link} 
-        >{experience.company_name}</a> 
+       {experience.href_link ? (
+          <a href={experience.href_link} target="_blank" rel="noopener noreferrer">
+            {experience.company_name}
+          </a>
+        ) : (
+          experience.company_name
+        )} 
       </p>
       <p className='font-futura text-eerieBlack text-xl'>
         {experience.description}
@@ -60,7 +65,7 @@ const Experience = () => {
     <>
       <motion.div variants={textVariant()}>
         <p className={`${styles.sectionSubText} sm:pl-16 pl-[2rem]`}>
-          What I've done so far
+          7+ years
         </p>
         <h2 className={`${styles.sectionHeadText} sm:pl-16 pl-[2rem]`}>
           Work Experience.
@@ -106,7 +111,7 @@ const Experience = () => {
               ease-in-out"
               onClick={() =>
                 window.open(
-                  '../CiceroMarra-Intructional-Designer-2025.pdf', //paste the link to your resume here
+                  '/Cicero-Marra-Resume.pdf', //paste the link to your resume here
                   '_blank'
                 )
               }
@@ -120,7 +125,7 @@ const Experience = () => {
                   .querySelector('.download-btn')
                   .setAttribute('src', download);
               }}>
-              FULL RESUME
+              RESUME
               <img
                 src={download}
                 alt="download"

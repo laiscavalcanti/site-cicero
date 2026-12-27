@@ -62,15 +62,14 @@ const Navbar = () => {
               </div>
               <ul
                 className="list-none flex flex-col -gap-[1rem] 
-                items-start justify-end mt-[10rem] -ml-[35px]"
+                items-start justify-end mt-[10rem]"
               >
                 {navLinks.map((nav) => (
                   <li
-                    id={nav.id}
                     key={nav.id}
                     className={`${
                       active === nav.title ? "text-french" : "text-flashWhite"
-                    } text-[88px] sm:text-[20px] font-bold font-futuraHeavy 
+                    } text-[56px] font-bold font-futuraHeavy 
                       uppercase tracking-[1px] cursor-pointer`}
                     onClick={() => {
                       setToggle(!toggle);

@@ -15,22 +15,14 @@ import {
   figma,
   docker,
   graphql,
-  mockup,
   skill1,
   skill2,
   skill3,
   skill4,
   clap,
   tea,
-  projectb,
-  systemic,
-  mino1,
-  bala01,
-  comma2,
-  ford,
-  cover_agri,
-  micro01,
 } from "../assets";
+import { cases } from "./cases";
 
 export const navLinks = [
   {
@@ -49,20 +41,24 @@ export const navLinks = [
 
 const services = [
   {
-    title: "E-learning Development",
+    title: "eLearning Development",
+    detail: "Storyline, Rise, H5P",
     icon: skill4,
   },
   {
-    title: "Curriculum Design",
+    title: "Curriculum & Onboarding",
+    detail: "ADDIE, Agile, blended learning",
     icon: skill3,
   },
   {
-    title: "Visual Design",
-    icon: skill1,
+    title: "Storyboards & Scripts",
+    detail: "Built with your experts",
+    icon: skill2,
   },
   {
-    title: "Storyboards and Mockups",
-    icon: skill2,
+    title: "AI-Assisted Course Design",
+    detail: "Claude, HTML, Python, xAPI",
+    icon: skill1,
   },
 ];
 
@@ -121,24 +117,70 @@ const technologies = [
 
 const experiences = [
   {
-    title: "Instructional Designer",
-    company_name: "Mindbody",
+    title: "Associate Instructional Designer",
+    company_name: "Playlist (Mindbody)",
     icon: clap,
     iconBg: "#333333",
-    date: "Oct 2024 → Current",
-    href_link: "https://school2you.com/",
+    date: "Nov 2024 → Present",
+    href_link: "https://www.mindbodyonline.com/",
     description:
-      "Colaborated with experts to develop eLearning Paths for customers in the wellness industry and managed the company's Learning Center.",
+      "Build and update eLearning paths for wellness customers. Vibe code learning content with Claude (AI) and xAPI. Manage enrollments and data for the Learning Center.",
+  },
+  {
+    title: "Senior Instructional Designer",
+    company_name: "Maryville University (freelance)",
+    icon: clap,
+    iconBg: "#333333",
+    date: "Apr 2024 → Nov 2024",
+    href_link: "https://www.maryville.edu/",
+    description:
+      "Automated learning scripts for graduate Business courses with Claude. Built an HTML style guide and a Canvas publishing structure with Python.",
   },
   {
     title: "Instructional Designer",
-    company_name: "Ford LATAM",
+    company_name: "Ford Motor Company (via Percepta)",
     icon: clap,
     iconBg: "#333333",
-    date: "Oct 2023 → Nov 2024 ",
-    href_link: "https://school2you.com/",
+    date: "Nov 2023 → Nov 2024",
+    href_link: "https://www.ford.com/",
     description:
-      "Crafted technical content and elearning paths for inside areas of the company. Colaborated with experts to develop New Hires Onboarding Curriculum.",
+      "Designed technical training and a week-long blended onboarding for about 90 new hires in Latin America.",
+  },
+  {
+    title: "Instructional Designer",
+    company_name: "Advanced Problem Solving (freelance)",
+    icon: clap,
+    iconBg: "#333333",
+    date: "Nov 2023 → Oct 2024",
+    description:
+      "Technical training for first responders, firefighters and healthcare professionals.",
+  },
+  {
+    title: "Senior Training Manager",
+    company_name: "Sodexo (freelance)",
+    icon: clap,
+    iconBg: "#333333",
+    date: "Feb 2024 → Aug 2024",
+    description:
+      "Trained facilities-management trainers across Latin America. Built Salesforce eLearning and guides.",
+  },
+  {
+    title: "Instructional Designer",
+    company_name: "Ashoka (freelance)",
+    icon: clap,
+    iconBg: "#333333",
+    date: "Aug 2023 → Jan 2024",
+    description:
+      "Redesigned the onboarding curriculum and the structure of the L&D intranet.",
+  },
+  {
+    title: "Instructional Designer",
+    company_name: "Ceape Brazil (freelance)",
+    icon: clap,
+    iconBg: "#333333",
+    date: "Sep 2023 → Dec 2023",
+    description:
+      "Redesigned new-hire onboarding. Storyboarded and scripted financial-education courses.",
   },
   {
     title: "Instructional Designer",
@@ -148,215 +190,38 @@ const experiences = [
     date: "May 2021 → Nov 2023",
     href_link: "https://www.systemic.com.br/",
     description:
-      "Partnered with SME’s to revise curriculum for elementary schools. Designed e-learning solutions to improve students’ experience.",
+      "Designed and revised bilingual eLearning for primary and secondary schools.",
   },
   {
     title: "Instructional Designer",
-    company_name: "School2You",
-    icon: tea,
+    company_name: "School2You (part-time)",
+    icon: clap,
     iconBg: "#333333",
-    date: "Sept 2022 → May 2023",
-    href_link: "https://ibl-idiomas.com.br/",
+    date: "Sep 2022 → May 2023",
+    href_link: "https://school2you.com/",
     description:
-      "Designed online open courses for 6th to 12th grade student. Partnered with Director of Curriculum to revise content.",
+      "Built online courses for grades 6 to 12 with the Director of Curriculum.",
   },
   {
-    title: "Head Instructor",
-    company_name: "Instituto Brasileiro de Línguas (IBL)",
+    title: "Head Teacher",
+    company_name: "Instituto Brasileiro de Línguas",
     icon: tea,
     iconBg: "#333333",
-    date: "Sep. 2017 → May 2021",
+    date: "Nov 2017 → May 2021",
     href_link: "https://ibl-idiomas.com.br/",
     description:
-      "Selected and coached new instructors for language schools. Designed Curriculum and teaching assessments.",
+      "Led and coached the teaching staff. Designed eLearning activities.",
   },
 ];
 
-const projects = [
-  {
-    id: "project-1",
-    name: "AI & Rural Insurance",
-    description: "An AI Learning Design Experience",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: cover_agri,
-    repo: "/agritech",
-    demo: "/agritech",
-  },
-   {
-    id: "project-2",
-    name: "Microlearning",
-    description:
-      "A cross functional learning Experience",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: micro01,
-    repo: "/microlearning",
-    demo: "/microlearning",
-  },
-  {
-    id: "project-3",
-    name: "LXD Automobile Co.",
-    description: "Soft Skills for CX Support",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: ford,
-    repo: "/automobile",
-    demo: "/automobile",
-  },
-  {
-    id: "project-4",
-    name: "ARTICULATE STORYLINE",
-    description:
-      "The Quest of the Minotaur - An Interactive Mythological Adventure",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: mino1,
-    repo: "/minotaur",
-    demo: "/minotaur",
-  },
-  {
-    id: "project-5",
-    name: "Systemic Bilingual",
-    description:
-      "Instructional Design for Brazil's biggest bilingual teaching franchises",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: systemic,
-    repo: "/systemic-bilingual",
-    demo: "/systemic-bilingual",
-  },
-  {
-    id: "project-6",
-    name: "Curriculum Design",
-    description: "Curriculum and Learning Experience Design for a UX course",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: mockup,
-    repo: "/learning-experience-design",
-    demo: "/learning-experience-design",
-  },
-  {
-    id: "project-7",
-    name: "Bala de Prata",
-    description:
-      "A novel about the challenges of schooling and personalized learning.",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: bala01,
-    repo: "/bala-de-prata",
-    demo: "/bala-de-prata",
-  },
-  {
-    id: "project-8",
-    name: "Canva Online",
-    description:
-      "Online open education plataform “School2you” based in Argyle, Texas.",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: projectb,
-    repo: "/canva-online",
-    demo: "/canva-online",
-  },
-   
- 
-];
+// Project cards on the home page, in the order of constants/cases.js
+const projects = cases.map(({ path, name, description, card }) => ({
+  id: path,
+  name,
+  description,
+  image: card,
+  demo: path,
+}));
 
 export const contactsx = [
   {

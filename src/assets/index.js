@@ -49,7 +49,7 @@ import kelhel from "./company/kelhel.png";
 import microverse from "./company/microverse.png";
 
 import komikult from "./projects/komikult.png";
-import mockup from "./projects/mockup.png";
+import mockup from "./projects/mockup.webp";
 import meet from "./projects/meet.png";
 import sum from "./projects/sum.jpg";
 import persona from "./projects/persona.png";
@@ -59,8 +59,8 @@ import math from "./projects/math-magicians.png";
 import movie from "./projects/movie-metro.png";
 import nyeusi from "./projects/nyeusi.png";
 import space from "./projects/space-hub.png";
-import systemic from "./projects/systemic.png";
-import projectb from "./projects/projectb.png";
+import systemic from "./projects/systemic.webp";
+import projectb from "./projects/projectb.webp";
 
 import img1 from "./projects/01.png";
 import img2 from "./projects/02.png";
@@ -86,18 +86,18 @@ import systemicvideos from "./projects/systemicvideos.mp4";
 import comma from "./projects/comma.mp4";
 import comma2 from "./projects/comma2.png";
 
-import gifford from "./projects/gifford.gif";
+import gifford from "./projects/gifford.webp";
 import ford from "./projects/ford.webp";
 
 import video_agri from "./projects/video_agri.mp4";
-import cover_agri from "./projects/cover_agri.jpg";
+import cover_agri from "./projects/cover_agri.webp";
 import agro01 from "./projects/agro01.png";
 import agro02 from "./projects/agro02.png";
 import agri03 from "./projects/agri03.png";
 
 import micro01 from "./projects/micro01.png";
 import micro02 from "./projects/micro02.png";
-import micro03 from "./projects/micro03.gif";
+import micro03 from "./projects/micro03.webp";
 import micro04 from "./projects/micro04.png";
 
 
